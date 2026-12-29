@@ -1,0 +1,93 @@
+Volver al estudio
+Muestra y unidad
+29 marcas del catálogo. Los campos sobre Buró, aprobación garantizada, anticipos y permisos de aplicaciones quedaron sin verificar. No forman parte de los diez criterios ni permiten clasificar a una marca como fraudulenta.
+Cada fila de la base vincula una marca del catálogo con un producto candidato. Varias marcas pueden compartir operador. Los resultados describen únicamente la muestra.
+Códigos de evidencia
+Código |
+Regla |
+Observaciones |
+D |
+Se acreditaron todos los elementos del criterio |
+163 |
+P |
+Se acreditó parte del criterio |
+78 |
+U |
+Evidencia insuficiente, contradictoria o inaccesible |
+49 |
+M |
+Ausencia documentada según el criterio |
+0 |
+X |
+No aplica y se excluye del denominador |
+0 |
+Reglas de divulgación completa
+Campo |
+Información requerida |
+interest_rate_basis |
+Tasa, periodo y tipo aplicables |
+cat_number_basis_date |
+CAT numérico, tratamiento del IVA y fecha de cálculo |
+opening_fee |
+Importe o regla de apertura, o exención expresa |
+ongoing_other_fees |
+Comisiones periódicas y otros cargos especificados |
+entity_and_contact |
+Identidad de la entidad y datos de contacto |
+registration_disclosed |
+Identificador o situación registral indicada expresamente |
+public_contract |
+Contrato o condiciones aplicables al producto |
+privacy_notice |
+Aviso de privacidad aplicable |
+complaints_channel |
+Canal de reclamaciones identificado |
+conditional_approval |
+Condiciones de aprobación y evaluación |
+Método y cálculos
+El denominador incluye los casos sin resolver y excluye X. Las brechas en puntos porcentuales se calculan antes del redondeo. Los recuentos no miden el cumplimiento legal ni generan una clasificación ponderada.
+N = D + P + U + M
+D_pct = 100 × D / N
+DP_pct = 100 × (D + P) / N
+U_pct = 100 × U / N
+M_pct = 100 × M / N
+Las consultas registrales usan como denominador las 29 marcas. No se realizaron solicitudes de crédito ni auditorías de permisos de aplicaciones. La falta de datos no prueba que exista o no una práctica determinada.
+Diccionario de datos
+Los CSV usan UTF-8 y comas. Una celda vacía no equivale a cero. La clave candidate_id une los archivos. Separa source_ids por punto y coma y busca cada valor en source_id del registro.
+Marca y producto. brand identifica el nombre comercial y product la oferta revisada. listed_on_valtuma indica si la marca figuraba en el catálogo. product_cohort registra la selección para el análisis secundario. registry_match_status describe el resultado de la consulta de identidad. Una coincidencia no implica aprobación del producto.
+Matriz y resultados. category agrupa criterios afines. subcriterion identifica la prueba y status su código de evidencia. cohort delimita la muestra. metric identifica la prueba o el grupo de pruebas. n_rows incluye todas las observaciones y n_applicable excluye X.
+Fuentes. url es la dirección consultada y final_url el destino tras redirecciones. accessed_utc indica el momento de consulta en UTC y http_status la respuesta del servidor cuando está disponible.
+Base por marca
+Base por marca (CSV)
+Campos de divulgación en data.csv
+La versión pública 1.0 utiliza la matriz de divulgación v10, con corte al 24 de diciembre de 2026.
+Para cada campo de la tabla, quita el sufijo _status para obtener el subcriterion de matrix.csv. Busca el mismo candidate_id y consulta status. D indica información completa, P parcial, U sin resolver, M ausencia documentada en las fuentes revisadas y X no aplica.
+Otros campos de data.csv — snapshot_date · candidate_id · brand · listed_on_valtuma · product · registry_match_status · registry_source_ids · product_source_ids · product_cohort · anuncia_sin_buro · anuncia_aprobacion_garantizada · pago_anticipado_para_liberar · permisos_app · license
+registry_match_status describe el resultado de la búsqueda de la entidad en el registro. Los resultados registrales no usan los códigos de divulgación.
+Columna | Criterio |
+entity_and_contact_status | Identidad de la entidad y datos de contacto |
+registration_disclosed_status | Identificador o situación registral indicada expresamente |
+public_contract_status | Contrato o condiciones aplicables al producto |
+privacy_notice_status | Aviso de privacidad aplicable |
+interest_rate_basis_status | Tasa, periodo y tipo aplicables |
+cat_number_basis_date_status | CAT numérico, tratamiento del IVA y fecha de cálculo |
+opening_fee_status | Importe o regla de apertura, o exención expresa |
+ongoing_other_fees_status | Comisiones periódicas y otros cargos especificados |
+conditional_approval_status | Condiciones de aprobación y evaluación |
+complaints_channel_status | Canal de reclamaciones identificado |
+Matriz de criterios
+Matriz de criterios (CSV)
+Campos — candidate_id, market, category, subcriterion, status, source_ids
+Resultados agregados
+Resultados agregados (CSV)
+Campos — study_id, cohort, metric, level, n_applicable, n_rows, D, P, U, M, X, D_pct, DP_pct, U_pct, M_pct, denominator_rule, evidence_join, note
+Resultados de consultas registrales
+Resultados de consultas registrales (CSV)
+Campos — cohort, status, n, denominator, pct, member_ids, note
+Registro de fuentes
+Registro de fuentes (CSV)
+Campos — source_id, market, brand, url, accessed_utc, http_status, final_url
+Reproducir los resultados
+Descargar paquete de reproducción (ZIP)
+Extrae el ZIP y abre una terminal en la carpeta. Ejecuta python3 reproduce.py o py -3 reproduce.py con el lanzador de Windows. Compara los resultados con expected-output.txt. El programa comprueba los recuentos de la matriz. No repite las consultas originales ni valida las estadísticas externas.
+Fuentes primarias y registro de evidencias · Volver al estudio
