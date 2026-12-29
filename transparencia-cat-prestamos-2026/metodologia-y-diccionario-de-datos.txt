@@ -1,0 +1,168 @@
+Volver al estudio
+Muestra y unidad
+29 marcas del catálogo. El subconjunto de 11 reúne productos con coincidencia registral. No se calculó un CAT promedio entre marcas.
+Cada fila de la base vincula una marca del catálogo con un producto candidato. Varias marcas pueden compartir operador. Los resultados describen únicamente la muestra.
+Códigos de evidencia
+Código |
+Regla |
+Observaciones |
+D |
+Se acreditaron todos los elementos del criterio |
+409 |
+P |
+Se acreditó parte del criterio |
+331 |
+U |
+Evidencia insuficiente, contradictoria o inaccesible |
+159 |
+M |
+Ausencia documentada según el criterio |
+0 |
+X |
+No aplica y se excluye del denominador |
+0 |
+Reglas de divulgación completa
+Campo |
+Información requerida |
+amount_and_term_bounds |
+Límites inferiores y superiores del monto y del plazo |
+interest_rate_basis |
+Tasa, periodo y tipo aplicables |
+repayment_frequency |
+Frecuencia de pago |
+cat_number_basis_date |
+CAT numérico, tratamiento del IVA y fecha de cálculo |
+opening_fee |
+Importe o regla de apertura, o exención expresa |
+ongoing_other_fees |
+Comisiones periódicas y otros cargos especificados |
+insurance_requirement_cost |
+Aplicabilidad y costo del seguro o constancia de que no aplica |
+tax_treatment |
+Tratamiento fiscal de los cargos pertinentes |
+late_and_early_costs |
+Condiciones y costos de mora y pago anticipado |
+age_residency |
+Requisitos de edad y residencia |
+income_employment |
+Ingresos, empleo y condiciones de acreditación |
+bank_account |
+Requisito de cuenta bancaria |
+documents |
+Lista de documentos requeridos |
+credit_affordability_check |
+Descripción de la evaluación crediticia o de capacidad de pago |
+entity_and_contact |
+Identidad de la entidad y datos de contacto |
+registration_disclosed |
+Identificador o situación registral indicada expresamente |
+public_contract |
+Contrato o condiciones aplicables al producto |
+privacy_notice |
+Aviso de privacidad aplicable |
+complaints_channel |
+Canal de reclamaciones identificado |
+channel_steps_documents |
+Canales, pasos y documentos para la solicitud |
+conditional_approval |
+Condiciones de aprobación y evaluación |
+payout_timing |
+Plazo de desembolso y condiciones |
+payment_methods |
+Canales de pago |
+promo_limits |
+Condiciones y límites de las promociones |
+individual_approval |
+Decisión individual sujeta a evaluación |
+consistency_across_sources |
+Coherencia de condiciones equivalentes entre fuentes |
+new_repeat_distinction |
+Diferencias entre clientes nuevos y recurrentes cuando proceda |
+numeric_example_or_calculator |
+Ejemplo numérico o simulador funcional |
+total_or_schedule |
+Monto total a pagar o calendario completo |
+assumptions_currency_date |
+Supuestos, moneda y fecha o vigencia |
+included_excluded_costs |
+Desglose de los costos incluidos y excluidos |
+Método y cálculos
+El denominador incluye los casos sin resolver y excluye X. Las brechas en puntos porcentuales se calculan antes del redondeo. Los recuentos no miden el cumplimiento legal ni generan una clasificación ponderada.
+N = D + P + U + M
+D_pct = 100 × D / N
+DP_pct = 100 × (D + P) / N
+U_pct = 100 × U / N
+M_pct = 100 × M / N
+Se planearon cuatro escenarios por marca en MXN. S1 y S2 corresponden a $1,000 a 30 días y $3,000 a 90 días. S3 y S4 corresponden a $10,000 a 12 meses y $30,000 a 24 meses. En los dos ejemplos de BanCoppel se sumaron los pagos del calendario. El anticipo neto se supuso igual al principal. El costo equivale al total menos el anticipo neto. effective_cost_pct = 100 × costo / anticipo neto. Es el porcentaje del plazo completo y no equivale al CAT. En S4 se conservó una diferencia de redondeo de $0.02 MXN en los componentes. Los CAT se presentan por producto, fecha y base de IVA.
+Diccionario de datos
+Los CSV usan UTF-8 y comas. Una celda vacía no equivale a cero. La clave candidate_id une los archivos. Separa source_ids por punto y coma y busca cada valor en source_id del registro.
+Marca y producto. brand identifica el nombre comercial y product la oferta revisada. listed_on_valtuma indica si la marca figuraba en el catálogo. product_cohort registra la selección para el análisis secundario. registry_match_status describe el resultado de la consulta de identidad. Una coincidencia no implica aprobación del producto.
+Matriz y resultados. category agrupa criterios afines. subcriterion identifica la prueba y status su código de evidencia. cohort delimita la muestra. metric identifica la prueba o el grupo de pruebas. n_rows incluye todas las observaciones y n_applicable excluye X.
+Fuentes. url es la dirección consultada y final_url el destino tras redirecciones. accessed_utc indica el momento de consulta en UTC y http_status la respuesta del servidor cuando está disponible.
+Observaciones del CAT
+Observaciones del CAT (CSV)
+Campos — candidate_id, cat_value, cat_type, iva_basis, calculation_date, validity, product, scenario, source_ids, status, publication_rule
+Base por marca
+Base por marca (CSV)
+Campos de divulgación en data.csv
+La versión pública 1.0 utiliza la matriz de divulgación v10, con corte al 24 de diciembre de 2026.
+Para cada campo de la tabla, quita el sufijo _status para obtener el subcriterion de matrix.csv. Busca el mismo candidate_id y consulta status. D indica información completa, P parcial, U sin resolver, M ausencia documentada en las fuentes revisadas y X no aplica.
+Otros campos de data.csv — snapshot_date · candidate_id · brand · listed_on_valtuma · product · registry_match_status · registry_source_ids · product_source_ids · product_cohort · license
+registry_match_status describe el resultado de la búsqueda de la entidad en el registro. Los resultados registrales no usan los códigos de divulgación.
+Columna | Criterio |
+amount_and_term_bounds_status | Límites inferiores y superiores del monto y del plazo |
+interest_rate_basis_status | Tasa, periodo y tipo aplicables |
+repayment_frequency_status | Frecuencia de pago |
+cat_number_basis_date_status | CAT numérico, tratamiento del IVA y fecha de cálculo |
+opening_fee_status | Importe o regla de apertura, o exención expresa |
+ongoing_other_fees_status | Comisiones periódicas y otros cargos especificados |
+insurance_requirement_cost_status | Aplicabilidad y costo del seguro o constancia de que no aplica |
+tax_treatment_status | Tratamiento fiscal de los cargos pertinentes |
+late_and_early_costs_status | Condiciones y costos de mora y pago anticipado |
+age_residency_status | Requisitos de edad y residencia |
+income_employment_status | Ingresos, empleo y condiciones de acreditación |
+bank_account_status | Requisito de cuenta bancaria |
+documents_status | Lista de documentos requeridos |
+credit_affordability_check_status | Descripción de la evaluación crediticia o de capacidad de pago |
+entity_and_contact_status | Identidad de la entidad y datos de contacto |
+registration_disclosed_status | Identificador o situación registral indicada expresamente |
+public_contract_status | Contrato o condiciones aplicables al producto |
+privacy_notice_status | Aviso de privacidad aplicable |
+complaints_channel_status | Canal de reclamaciones identificado |
+channel_steps_documents_status | Canales, pasos y documentos para la solicitud |
+conditional_approval_status | Condiciones de aprobación y evaluación |
+payout_timing_status | Plazo de desembolso y condiciones |
+payment_methods_status | Canales de pago |
+promo_limits_status | Condiciones y límites de las promociones |
+individual_approval_status | Decisión individual sujeta a evaluación |
+consistency_across_sources_status | Coherencia de condiciones equivalentes entre fuentes |
+new_repeat_distinction_status | Diferencias entre clientes nuevos y recurrentes cuando proceda |
+numeric_example_or_calculator_status | Ejemplo numérico o simulador funcional |
+total_or_schedule_status | Monto total a pagar o calendario completo |
+assumptions_currency_date_status | Supuestos, moneda y fecha o vigencia |
+included_excluded_costs_status | Desglose de los costos incluidos y excluidos |
+Cómo se revisó el criterio del CAT
+En matrix.csv, selecciona cat_number_basis_date. De las 29 marcas, 9 tienen código D, 11 tienen P y 9 tienen U. La fecha puede estar indicada por mes y año. El código D no garantiza que la oferta siga vigente.
+La matriz de trabajo v7 tenía diez casos D. En v8 pasaron a P Baubap (MX-07), por una fecha de junio de 2024 sin vigencia acreditada al corte, y MoneyMan (MX-23), por dos valores que no pudimos conciliar para el mismo ejemplo. En v9, Creditea (MX-12) pasó de P a D al distinguir la línea de crédito del financiamiento de compras. La matriz v10 conserva esos cambios. Todas las versiones corresponden al mismo corte de investigación.
+Matriz de criterios
+Matriz de criterios (CSV)
+Campos — candidate_id, market, category, subcriterion, status, source_ids
+Resultados agregados
+Resultados agregados (CSV)
+Campos — study_id, cohort, metric, level, n_applicable, n_rows, D, P, U, M, X, D_pct, DP_pct, U_pct, M_pct, denominator_rule, evidence_join, note
+Calendarios de pagos
+Calendarios de pagos (CSV)
+Campos — candidate_id, scenario_id, payment_no, date, principal, interest, iva, total, published_balance, source_ids
+Resultados de los escenarios
+Resultados de los escenarios (CSV)
+Campos — market, candidate_id, scenario_id, principal, term, unit, customer, status, calculator_source_ids
+Ejemplos conciliados
+Ejemplos conciliados (CSV)
+Campos — market, candidate_id, scenario_id, principal, term, unit, customer, status, total, cost, effective_cost_pct, calculator_source_ids, publication_rule
+Registro de fuentes
+Registro de fuentes (CSV)
+Campos — source_id, market, brand, url, accessed_utc, http_status, final_url
+Reproducir los resultados
+Descargar paquete de reproducción (ZIP)
+Extrae el ZIP y abre una terminal en la carpeta. Ejecuta python3 reproduce.py o py -3 reproduce.py con el lanzador de Windows. Compara los resultados con expected-output.txt. El programa comprueba los recuentos de la matriz. No repite las consultas originales ni valida las estadísticas externas.
+Fuentes primarias y registro de evidencias · Volver al estudio
