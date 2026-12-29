@@ -1,0 +1,6 @@
+cohort,status,n,denominator,pct,member_ids,note
+MX_nonbank_or_unknown,no_matching_record_in_queries,11,22,50.0,MX-01;MX-11;MX-13;MX-14;MX-15;MX-19;MX-24;MX-25;MX-26;MX-30;MX-32,"Search outcome, not registration/legal compliance or contracting identity determination"
+MX_nonbank_or_unknown,registry_record_found_operator_pending,2,22,9.09,MX-12;MX-23,"Search outcome, not registration/legal compliance or contracting identity determination"
+MX_nonbank_or_unknown,registry_record_matched_brand_or_legal_name,5,22,22.73,MX-07;MX-10;MX-18;MX-22;MX-33,"Search outcome, not registration/legal compliance or contracting identity determination"
+MX_nonbank_or_unknown,unrelated_or_historical_name_match,4,22,18.18,MX-02;MX-20;MX-29;MX-31,"Search outcome, not registration/legal compliance or contracting identity determination"
+MX_confirmed_SOFOM_ENR,registry_record_matched_brand_or_legal_name,5,5,100.0,MX-07;MX-10;MX-18;MX-22;MX-33,"Search outcome, not registration/legal compliance or contracting identity determination"
