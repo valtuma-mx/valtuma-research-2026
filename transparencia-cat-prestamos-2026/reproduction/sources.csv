@@ -1,0 +1,561 @@
+source_id,market,brand,url,accessed_utc,http_status,final_url
+MX-01-0,MX,Alvos,https://www.alvos.mx/prestamos-personales,2026-12-24T10:40:43.289101+00:00,200,https://www.alvos.mx/prestamos-personales
+MX-02-0,MX,AvaFin,https://www.avafin.mx/,2026-12-24T10:40:43.390669+00:00,200,https://www.avafin.mx/
+MX-02-1,MX,AvaFin,https://www.avafin.mx/quienes-somos,2026-12-24T10:40:43.521821+00:00,200,https://www.avafin.mx/quienes-somos
+MX-04-0,MX,BanCoppel,https://www.bancoppel.com/prestamo-personal/,2026-12-24T10:40:44.033101+00:00,200,https://www.bancoppel.com/prestamo-personal/
+MX-07-0,MX,Baubap,https://www.baubap.com/,2026-12-24T10:40:45.563259+00:00,200,https://www.baubap.com/
+MX-10-0,MX,Credilikeme,https://www.credi.mx/prestamos-personales/,2026-12-24T10:40:45.862922+00:00,200,https://www.credi.mx/prestamos-personales/
+MX-10-1,MX,Credilikeme,https://www.credi.mx/cat/,2026-12-24T10:40:45.899790+00:00,200,https://www.credi.mx/cat/
+MX-12-0,MX,Creditea,https://www.creditea.mx/precios,2026-12-24T10:40:46.201924+00:00,200,https://www.creditea.mx/precios
+MX-18-0,MX,Kueski,https://www.kueski.com/prestamos-personales,2026-12-24T10:40:47.105678+00:00,200,https://www.kueski.com/prestamos-personales
+MX-22-0,MX,Lime24,https://www.lime24.mx/,2026-12-24T10:40:47.491631+00:00,200,https://www.lime24.mx/
+MX-22-1,MX,Lime24,https://www.lime24.mx/documents,2026-12-24T10:40:48.355401+00:00,200,https://www.lime24.mx/documents
+MX-25-0,MX,Provident México,https://www.provident.com.mx/beneficios-provident/prestamo-personal-provident,2026-12-24T10:40:49.010752+00:00,200,https://www.provident.com.mx/beneficios-provident/prestamo-personal-provident
+MX-31-0,MX,Unimex,https://unimex.com.mx/service/prestamo-personal/,2026-12-24T10:40:49.887900+00:00,200,https://unimex.com.mx/service/prestamo-personal/
+MX-33-0,MX,Vivus,https://www.vivus.com.mx/,2026-12-24T10:40:50.019282+00:00,200,https://www.vivus.com.mx/
+MX-33-1,MX,Vivus,https://www.vivus.com.mx/terminos-y-condiciones/,2026-12-24T10:40:50.069763+00:00,200,https://www.vivus.com.mx/terminos-y-condiciones/
+MX_ENIF,MX,official statistics / methodology,https://www.inegi.org.mx/contenidos/programas/enif/2024/doc/enif_2024_resultados.pdf,2026-12-24T10:39:26.827305+00:00,200,https://www.inegi.org.mx/contenidos/programas/enif/2024/doc/enif_2024_resultados.pdf
+MX-01-ADD-0,MX,Alvos,https://www.alvos.mx/preguntas-frecuentes,2026-12-24T11:00:22.330003+00:00,200,https://www.alvos.mx/preguntas-frecuentes
+MX-02-ADD-0,MX,AvaFin,https://www.avafin.mx/como-funciona/preguntas-frecuentes,2026-12-24T11:00:23.334958+00:00,200,https://www.avafin.mx/como-funciona/preguntas-frecuentes
+MX-02-ADD-1,MX,AvaFin,https://www.avafin.mx/aviso-de-privacidad,2026-12-24T11:00:23.644990+00:00,200,https://www.avafin.mx/aviso-de-privacidad
+MX-07-ADD-0,MX,Baubap,https://www.baubap.com/preguntas-frecuentes,2026-12-24T11:00:26.362337+00:00,200,https://www.baubap.com/preguntas-frecuentes
+MX-07-ADD-2,MX,Baubap,https://www.baubap.com/politica-de-privacidad,2026-12-24T11:00:28.680499+00:00,200,https://www.baubap.com/politica-de-privacidad
+MX-08-ADD-1,MX,BBVA México,https://www.bbva.mx/personas/aviso-de-privacidad,2026-12-24T11:00:28.867278+00:00,200,https://www.bbva.mx/personas/aviso-de-privacidad.html
+MX-10-ADD-1,MX,Credilikeme,https://www.credi.mx/privacidad/,2026-12-24T11:00:29.696570+00:00,200,https://www.credi.mx/privacidad/
+MX-10-ADD-2,MX,Credilikeme,https://www.credi.mx/subsite/info/faq/,2026-12-24T11:00:30.027298+00:00,200,https://www.credi.mx/subsite/info/faq/
+MX-11-ADD-1,MX,CrediPleno,https://credipleno.mx/terminos-y-condiciones,2026-12-24T11:00:30.288750+00:00,200,https://credipleno.mx/terminos-y-condiciones
+MX-12-ADD-0,MX,Creditea,https://www.creditea.mx/prestamos-personales,2026-12-24T11:00:33.842731+00:00,200,https://www.creditea.mx/prestamos-personales
+MX-15-ADD-0,MX,Dineria,https://www.dineria.mx/documents/t%C3%A9rminos-y-condiciones-de-uso-del-sitio.pdf,2026-12-24T11:00:34.131388+00:00,200,https://www.dineria.mx/documents/t%C3%A9rminos-y-condiciones-de-uso-del-sitio.pdf
+MX-15-ADD-1,MX,Dineria,https://www.dineria.mx/documents/aviso-de-privacidad.pdf,2026-12-24T11:00:34.212757+00:00,200,https://www.dineria.mx/documents/aviso-de-privacidad.pdf
+MX-20-ADD-1,MX,Lanu,https://www.lanu.mx/documents/terminos-y-condiciones.pdf,2026-12-24T11:00:37.153375+00:00,200,https://www.lanu.mx/documents/terminos-y-condiciones.pdf
+MX-22-ADD-0,MX,Lime24,https://www.lime24.mx/question-answer,2026-12-24T11:00:37.286074+00:00,200,https://www.lime24.mx/question-answer
+MX-24-ADD-1,MX,Prestomin,https://www.prestomin.mx/documents/terminos-y-condiciones.pdf,2026-12-24T11:00:41.242497+00:00,200,https://www.prestomin.mx/documents/terminos-y-condiciones.pdf
+MX-25-ADD-1,MX,Provident México,https://www.provident.com.mx/privacidad,2026-12-24T11:00:41.357752+00:00,200,https://www.provident.com.mx/privacidad
+MX-28-ADD-0,MX,Scotiabank,https://cdn.aglty.io/scotia-bank-mexico/pdf/transparencia/costos-comisiones/cardex-prestamo-personal.pdf,2026-12-24T11:00:45.264761+00:00,200,https://cdn.aglty.io/scotia-bank-mexico/pdf/transparencia/costos-comisiones/cardex-prestamo-personal.pdf
+MX-30-ADD-0,MX,TurboPeso,https://turbopeso.mx/terminos-y-condiciones,2026-12-24T11:00:45.902093+00:00,200,https://turbopeso.mx/terminos-y-condiciones
+MX-33-ADD-0,MX,Vivus,https://www.vivus.com.mx/links/vivus_aviso,2026-12-24T11:00:47.290718+00:00,200,https://www.vivus.com.mx/media/Aviso_de_Privacidad_para_Clientes.pdf
+MX-12-NEW-0,MX,Creditea,https://www.creditea.mx/politica-y-aviso-de-privacidad,2026-12-24T11:11:42.455813+00:00,200,https://www.creditea.mx/politica-y-aviso-de-privacidad
+MX-14-NEW-0,MX,CrediVenus,https://credivenus.mx/terminos-y-condiciones,2026-12-24T11:11:43.328776+00:00,200,https://credivenus.mx/terminos-y-condiciones
+MX-19-NEW-0,MX,LanaClick,https://lanaclick.mx/terminos-y-condiciones,2026-12-24T11:11:44.538926+00:00,200,https://lanaclick.mx/terminos-y-condiciones
+MX-32-NEW-0,MX,VasXLana,https://vasxlana.mx/terminos-y-condiciones,2026-12-24T11:11:44.555005+00:00,200,https://vasxlana.mx/terminos-y-condiciones
+MX-12-RECA-0,MX,Creditea,https://registros.condusef.gob.mx/reca/busqueda.php?page=1&limit=50&sector=reca&search_type=simple&q=Creditea,2026-12-24T11:11:49.398875+00:00,200,https://registros.condusef.gob.mx/reca/busqueda.php?page=1&limit=50&sector=reca&search_type=simple&q=Creditea
+MX-06-DOC-1,MX,Banorte,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/542070a.pdf,2026-12-24T11:15:03.991920+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/542070a.pdf
+MX-07-DOC-0,MX,Baubap,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/144983c.pdf,2026-12-24T11:15:07.312476+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/144983c.pdf
+MX-07-DOC-1,MX,Baubap,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/512367a.pdf,2026-12-24T11:15:07.494253+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/512367a.pdf
+MX-10-DOC-0,MX,Credilikeme,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/128418c.pdf,2026-12-24T11:15:10.596754+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/128418c.pdf
+MX-10-DOC-1,MX,Credilikeme,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/494731a.pdf,2026-12-24T11:15:10.675806+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/494731a.pdf
+MX-17-DOC-0,MX,HSBC México,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/135666c.pdf,2026-12-24T11:15:13.429229+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/135666c.pdf
+MX-17-DOC-2,MX,HSBC México,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/535328a.pdf,2026-12-24T11:15:13.496978+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/535328a.pdf
+MX-17-DOC-7,MX,HSBC México,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/535335a.pdf,2026-12-24T11:15:16.355387+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/535335a.pdf
+MX-18-DOC-0,MX,Kueski,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/141875c.pdf,2026-12-24T11:15:16.459451+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/141875c.pdf
+MX-18-DOC-1,MX,Kueski,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/572367a.pdf,2026-12-24T11:15:18.816644+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/572367a.pdf
+MX-18-DOC-3,MX,Kueski,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/141876c.pdf,2026-12-24T11:15:18.856552+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/141876c.pdf
+MX-18-DOC-4,MX,Kueski,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/572372a.pdf,2026-12-24T11:15:18.875460+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/572372a.pdf
+MX-22-DOC-0,MX,Lime24,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/124754c.pdf,2026-12-24T11:15:19.076032+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/124754c.pdf
+MX-22-DOC-1,MX,Lime24,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/474033a.pdf,2026-12-24T11:15:22.072907+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/474033a.pdf
+MX-27-DOC-0,MX,Santander,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/134815c.pdf,2026-12-24T11:15:22.077934+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/134815c.pdf
+MX-27-DOC-2,MX,Santander,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/530396a.pdf,2026-12-24T11:15:22.274730+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/530396a.pdf
+MX-33-DOC-0,MX,Vivus,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/140826c.pdf,2026-12-24T11:15:24.526939+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/140826c.pdf
+MX-33-DOC-1,MX,Vivus,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/565788a.pdf,2026-12-24T11:15:24.541322+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/565788a.pdf
+MX-04-CARD-10,MX,BanCoppel,https://registros.condusef.gob.mx/reca/tarjeta_nueva.php?pidact=144386&numreg=1654-999-037863%2F09-01070-0526,2026-12-24T11:19:01.445515+00:00,200,https://registros.condusef.gob.mx/reca/tarjeta_nueva.php?pidact=144386&numreg=1654-999-037863%2F09-01070-0526
+MX-04-DOC-20,MX,BanCoppel,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/141473c.pdf,2026-12-24T11:19:06.717218+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/141473c.pdf
+MX-04-DOC-25,MX,BanCoppel,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/569949a.pdf,2026-12-24T11:19:06.720932+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/569949a.pdf
+MX-04-DOC-26,MX,BanCoppel,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/569950a.pdf,2026-12-24T11:19:09.666846+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/569950a.pdf
+MX-04-DOC-27,MX,BanCoppel,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/569951a.pdf,2026-12-24T11:19:09.668352+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/569951a.pdf
+MX-04-DOC-34,MX,BanCoppel,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/586288a.pdf,2026-12-24T11:19:12.705725+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/586288a.pdf
+MX-06-BROWSER-0,MX,Banorte,https://www.banorte.com/Personal/Credito-Personal-Banorte.html,2026-12-24T11:14:02.026570+00:00,Not exposed (rendered / PDF exported),https://www.banorte.com/Personal/Credito-Personal-Banorte.html
+MX-06-BROWSER-1,MX,Banorte,https://www.banorte.com/dam/jcr%3A991cc7c0-554c-4059-8f28-be3137b0d7ba/Credito-Personal.pdf,2026-12-24T11:14:07.150344+00:00,Not exposed (rendered / PDF exported),https://www.banorte.com/dam/jcr%3A991cc7c0-554c-4059-8f28-be3137b0d7ba/Credito-Personal.pdf
+MX-04-BROWSER-0,MX,BanCoppel,https://www.bancoppel.com/prestamo-personal/,2026-12-24T11:20:52.960372+00:00,Not exposed (rendered / PDF exported),https://www.bancoppel.com/prestamo-personal/
+MX-04-BROWSER-1,MX,BanCoppel,https://www.bancoppel.com/prestamo-personal/,2026-12-24T11:20:52.964372+00:00,Not exposed (rendered / PDF exported),https://www.bancoppel.com/prestamo-personal/
+MX-04-BROWSER-2,MX,BanCoppel,https://www.bancoppel.com/prestamo-personal/,2026-12-24T11:21:16.863319+00:00,Not exposed (rendered / PDF exported),https://www.bancoppel.com/prestamo-personal/
+MX-04-BROWSER-3,MX,BanCoppel,https://www.bancoppel.com/prestamo-personal/,2026-12-24T11:21:16.871319+00:00,Not exposed (rendered / PDF exported),https://www.bancoppel.com/prestamo-personal/
+MX-08-P4-0,MX,BBVA México,https://www.bbva.mx/personas/productos/creditos/prestamos-personales/prestamo-personal-inmediato.html,2026-12-24T11:36:49.644801+00:00,200,https://www.bbva.mx/personas/productos/creditos/prestamos-personales/prestamo-personal-inmediato.html
+MX-17-P4-0,MX,HSBC México,https://www.hsbc.com.mx/creditos/personales/personal/,2026-12-24T11:36:53.524199+00:00,200,https://www.hsbc.com.mx/creditos/personales/personal/
+MX-02-P4-0,MX,AvaFin,https://www.avafin.mx/aviso-de-privacidad/aviso-de-privacidad-para-clientes-y-prospectos,2026-12-24T11:43:28.855360+00:00,200,https://www.avafin.mx/aviso-de-privacidad/aviso-de-privacidad-para-clientes-y-prospectos
+MX-29-P6-0,MX,Toya,https://toya.mx/po/api/attachment/get/terms_and_conditions_short,2026-12-24T11:57:44.338838+00:00,200,https://toya.mx/po/api/attachment/get/terms_and_conditions_short
+MX-29-P6-1,MX,Toya,https://toya.mx/po/api/attachment/get/privacy_policy,2026-12-24T11:57:44.339727+00:00,200,https://toya.mx/po/api/attachment/get/privacy_policy
+MX-29-B6-table-txt,MX,Toya,https://toya.mx/,2026-12-24T15:52:18.723407+00:00,Not exposed (rendered browser evidence),https://toya.mx/
+MX-29-B6-home-txt,MX,Toya,https://toya.mx/,2026-12-24T15:52:14.151611+00:00,Not exposed (rendered browser evidence),https://toya.mx/
+MX-26-W6-10,MX,Rayo Credit,https://rayocredit.com/mx/,2026-12-24T11:57:18.695Z,Not exposed (search-rendered extract),
+MX-26-W6-11,MX,Rayo Credit,https://rayocredit.com/mx/ayuda/,2026-12-24T11:57:18.695Z,Not exposed (search-rendered extract),
+MX-26-W6-12,MX,Rayo Credit,https://rayocredit.com/mx/requisitos/,2026-12-24T11:57:18.695Z,Not exposed (search-rendered extract),
+MX-23-W6-13,MX,MoneyMan,https://www.moneyman.com.mx/como-funciona/requisitos/,2026-12-24T11:57:18.695Z,Not exposed (search-rendered extract),
+MX-23-W6-14,MX,MoneyMan,https://www.moneyman.com.mx/prestamos-express/,2026-12-24T11:57:18.695Z,Not exposed (search-rendered extract),
+MX-13-W6-15,MX,Credito365,https://credito-365.mx/contactos/,2026-12-24T11:57:18.695Z,Not exposed (search-rendered extract),
+MX-26-W6-17,MX,Rayo Credit,https://rayocredit.com/mx/wp-content/uploads/sites/5/2024/11/Terminos_Condiciones_Prestamo_Rayo_MX_24062024.pdf#page=1,2026-12-24T11:57:18.695Z,Not exposed (search-rendered extract),
+MX-02-P7M-1,MX,AvaFin,https://www.avafin.mx/,2026-12-24T16:11:50+00:00,200,https://www.avafin.mx/
+MX-07-P7M-1,MX,Baubap,https://www.baubap.com/,2026-12-24T16:11:50+00:00,200,https://www.baubap.com/
+MX-07-P7M-2,MX,Baubap,https://www.baubap.com/preguntas-frecuentes,2026-12-24T16:11:50+00:00,200,https://www.baubap.com/preguntas-frecuentes
+MX-02-P7M-3,MX,AvaFin,https://www.avafin.mx/como-funciona/preguntas-frecuentes,2026-12-24T16:11:50+00:00,200,https://www.avafin.mx/como-funciona/preguntas-frecuentes
+MX-23-P7M-1,MX,MoneyMan,https://www.moneyman.com.mx/,2026-12-24T16:11:50+00:00,200,https://www.moneyman.com.mx/
+MX-02-P7M-4,MX,AvaFin,https://www.avafin.mx/aviso-de-privacidad/aviso-de-privacidad-para-clientes-y-prospectos,2026-12-24T16:11:50+00:00,200,https://www.avafin.mx/aviso-de-privacidad/aviso-de-privacidad-para-clientes-y-prospectos
+MX-20-P7M-4,MX,Lanu,https://www.lanu.mx/documents/terminos-y-condiciones.pdf,2026-12-24T16:11:51+00:00,200,https://www.lanu.mx/documents/terminos-y-condiciones.pdf
+MX-15-P7M-4,MX,Dineria,https://www.dineria.mx/documents/t%C3%A9rminos-y-condiciones-de-uso-del-sitio.pdf,2026-12-24T16:11:51+00:00,200,https://www.dineria.mx/documents/t%C3%A9rminos-y-condiciones-de-uso-del-sitio.pdf
+MX-29-P7M-3,MX,Toya,https://toya.mx/po/api/attachment/get/terms_and_conditions_short,2026-12-24T16:11:51+00:00,200,https://toya.mx/po/api/attachment/get/terms_and_conditions_short
+MX-24-P7M-4,MX,Prestomin,https://www.prestomin.mx/documents/terminos-y-condiciones.pdf,2026-12-24T16:11:51+00:00,200,https://www.prestomin.mx/documents/terminos-y-condiciones.pdf
+MX-24-P7M-5,MX,Prestomin,https://www.prestomin.mx/documents/aviso-de-privacidad.pdf,2026-12-24T16:11:51+00:00,200,https://www.prestomin.mx/documents/aviso-de-privacidad.pdf
+MX-20-P7M-5,MX,Lanu,https://www.lanu.mx/documents/aviso-de-privacidad.pdf,2026-12-24T16:11:51+00:00,200,https://www.lanu.mx/documents/aviso-de-privacidad.pdf
+MX-15-P7M-5,MX,Dineria,https://www.dineria.mx/documents/aviso-de-privacidad.pdf,2026-12-24T16:11:51+00:00,200,https://www.dineria.mx/documents/aviso-de-privacidad.pdf
+MX-29-P7M-4,MX,Toya,https://toya.mx/po/api/attachment/get/privacy_policy,2026-12-24T16:11:51+00:00,200,https://toya.mx/po/api/attachment/get/privacy_policy
+MX-03-P7M-3,MX,Banco Azteca,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/250821/contrato-credimax.pdf,2026-12-24T16:11:52+00:00,200,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/250821/contrato-credimax.pdf
+MX-26-P7M-1,MX,Rayo Credit,https://rayocredit.com/mx/,2026-12-24T16:11:52+00:00,200,https://rayocredit.com/mx/
+MX-26-P7M-6,MX,Rayo Credit,https://rayocredit.com/mx/requisitos/,2026-12-24T16:12:12+00:00,200,https://rayocredit.com/mx/requisitos/
+MX-23-P7M-6,MX,MoneyMan,https://www.moneyman.com.mx/terminosycondiciones/,2026-12-24T16:12:12+00:00,200,https://www.moneyman.com.mx/terminosycondiciones/
+MX-26-P7M-7,MX,Rayo Credit,https://rayocredit.com/mx/ayuda/,2026-12-24T16:12:12+00:00,200,https://rayocredit.com/mx/ayuda/
+MX-26-P7M-8,MX,Rayo Credit,https://rayocredit.com/mx/acerca/,2026-12-24T16:12:13+00:00,200,https://rayocredit.com/mx/acerca/
+MX-23-P7M-8,MX,MoneyMan,https://www.moneyman.com.mx/como-funciona/requisitos/,2026-12-24T16:12:13+00:00,200,https://www.moneyman.com.mx/como-funciona/requisitos/
+MX-26-P7M-10,MX,Rayo Credit,https://rayocredit.com/mx/simula-tu-credito/,2026-12-24T16:12:13+00:00,200,https://rayocredit.com/mx/simula-tu-credito/
+MX-26-P7M-11,MX,Rayo Credit,https://rayocredit.com/mx/medios-de-pago/,2026-12-24T16:12:13+00:00,200,https://rayocredit.com/mx/medios-de-pago/
+MX-23-P7M-9,MX,MoneyMan,https://www.moneyman.com.mx/como-funciona/extensiones/,2026-12-24T16:12:14+00:00,200,https://www.moneyman.com.mx/como-funciona/extensiones/
+MX-26-P7M-12,MX,Rayo Credit,https://rayocredit.com/mx/politica-de-tratamiento-de-datos-rayo-mexico/,2026-12-24T16:12:14+00:00,200,https://rayocredit.com/mx/politica-de-tratamiento-de-datos-rayo-mexico/
+MX-26-P7M-13,MX,Rayo Credit,https://rayocredit.com/mx/prestamos-en-linea/,2026-12-24T16:12:14+00:00,200,https://rayocredit.com/mx/prestamos-en-linea/
+MX-26-P7M-15,MX,Rayo Credit,https://rayocredit.com/mx/wp-content/uploads/sites/5/2024/11/Terminos_Condiciones_Prestamo_Rayo_MX_24062024.pdf,2026-12-24T16:12:14+00:00,200,https://rayocredit.com/mx/wp-content/uploads/sites/5/2024/11/Terminos_Condiciones_Prestamo_Rayo_MX_24062024.pdf
+MX-23-P7M-10,MX,MoneyMan,https://www.moneyman.com.mx/como-funciona/como-puedo-pagar-mi-prestamo/,2026-12-24T16:12:14+00:00,200,https://www.moneyman.com.mx/pagar-mi-prestamo/
+MX-23-P7M-12,MX,MoneyMan,https://www.moneyman.com.mx/como-funciona/aviso-de-privacidad/,2026-12-24T16:12:15+00:00,200,https://www.moneyman.com.mx/como-funciona/aviso-de-privacidad/
+MX-23-P7M-13,MX,MoneyMan,https://www.moneyman.com.mx/0-interes-en-tu-primer-prestamo/,2026-12-24T16:12:16+00:00,200,https://www.moneyman.com.mx/0-interes-en-tu-primer-prestamo/
+MX-23-P7M-14,MX,MoneyMan,https://www.moneyman.com.mx/calculadora-de-prestamos/,2026-12-24T16:12:16+00:00,200,https://www.moneyman.com.mx/calculadora-de-prestamos/
+MX-23-P7M-16,MX,MoneyMan,https://www.moneyman.com.mx/sobre-nosotros/,2026-12-24T16:12:17+00:00,200,https://www.moneyman.com.mx/sobre-nosotros/
+MX-23-P7M-18,MX,MoneyMan,https://www.moneyman.com.mx/defensor-del-cliente/,2026-12-24T16:12:18+00:00,200,https://www.moneyman.com.mx/defensor-del-cliente/
+MX-23-P7M-19,MX,MoneyMan,https://www.moneyman.com.mx/unidad-especializada-atencion-de-usuarios/,2026-12-24T16:12:18+00:00,200,https://www.moneyman.com.mx/unidad-especializada-atencion-de-usuarios/
+MX-23-P7M-20,MX,MoneyMan,https://www.moneyman.com.mx/como-funciona/,2026-12-24T16:12:19+00:00,200,https://www.moneyman.com.mx/como-funciona/
+MX-23-P7M-21,MX,MoneyMan,https://www.moneyman.com.mx/prestamos-personales/,2026-12-24T16:12:19+00:00,200,https://www.moneyman.com.mx/
+MX-03-P7M-13,MX,Banco Azteca,https://www.bancoazteca.com.mx/productos/prestamos/prestamos-personales.model.json,2026-12-24T16:12:29+00:00,200,https://www.bancoazteca.com.mx/productos/prestamos/prestamos-personales.model.json
+MX-03-P7M-16,MX,Banco Azteca,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/f-inf-credimax-credito-efectivo.pdf,2026-12-24T16:12:40+00:00,200,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/f-inf-credimax-credito-efectivo.pdf
+MX-03-P7M-17,MX,Banco Azteca,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/anexo-comisiones-credimax.pdf,2026-12-24T16:12:40+00:00,200,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/anexo-comisiones-credimax.pdf
+MX-03-P7M-18,MX,Banco Azteca,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/contrato-credimax.pdf,2026-12-24T16:12:40+00:00,200,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/contrato-credimax.pdf
+MX-03-P7M-21,MX,Banco Azteca,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/260227/f-inf-credimax.pdf,2026-12-24T16:12:43+00:00,200,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/260227/f-inf-credimax.pdf
+MX-03-P7M-22,MX,Banco Azteca,https://www.bancoazteca.com.mx/content/dam/azteca/docs/footer/aviso-de-privacidad/260317/aviso-privacidad-baz.pdf,2026-12-24T16:12:43+00:00,200,https://www.bancoazteca.com.mx/content/dam/azteca/docs/footer/aviso-de-privacidad/260317/aviso-privacidad-baz.pdf
+MX-03-P7M-23,MX,Banco Azteca,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamo-al-consumo/261217/f-inf-credimax-credito-al-consumo.pdf,2026-12-24T16:12:43+00:00,200,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamo-al-consumo/261217/f-inf-credimax-credito-al-consumo.pdf
+MX-02-P7M-7,MX,AvaFin,https://www.avafin.mx/prestamos/contrato-prestamo-rapido,2026-12-24T16:13:35+00:00,200,https://www.avafin.mx/prestamos/contrato-prestamo-rapido
+MX-02-P7M-9,MX,AvaFin,https://www.avafin.mx/prestamos/prestamos-personales,2026-12-24T16:13:35+00:00,200,https://www.avafin.mx/prestamos/prestamos-personales
+MX-02-P7M-10,MX,AvaFin,https://www.avafin.mx/como-funciona/como-obtener-un-prestamo,2026-12-24T16:13:35+00:00,200,https://www.avafin.mx/como-funciona/como-obtener-un-prestamo
+MX-02-P7M-11,MX,AvaFin,https://www.avafin.mx/como-funciona/pagar-el-prestamo,2026-12-24T16:13:36+00:00,200,https://www.avafin.mx/como-funciona/pagar-el-prestamo
+MX-02-P7M-13,MX,AvaFin,https://www.avafin.mx/plan-de-lealtad-avafin,2026-12-24T16:13:36+00:00,200,https://www.avafin.mx/plan-de-lealtad-avafin
+MX-02-P7M-14,MX,AvaFin,https://www.avafin.mx/somos-parte-de-capitec-bank,2026-12-24T16:13:36+00:00,200,https://www.avafin.mx/somos-parte-de-capitec-bank
+MX-07-P7M-6,MX,Baubap,https://www.baubap.com/contrato-prestamo,2026-12-24T16:14:09+00:00,200,https://www.baubap.com/contrato-prestamo
+MX-07-P7M-7,MX,Baubap,https://www.baubap.com/terminos-y-condiciones-primeras-solicitudes,2026-12-24T16:14:09+00:00,200,https://www.baubap.com/terminos-y-condiciones-primeras-solicitudes
+MX-07-P7M-8,MX,Baubap,https://www.baubap.com/prestamos,2026-12-24T16:14:09+00:00,200,https://www.baubap.com/prestamos
+MX-07-P7M-9,MX,Baubap,https://www.baubap.com/prestamo,2026-12-24T16:14:09+00:00,200,https://www.baubap.com/prestamo
+MX-07-P7M-10,MX,Baubap,https://www.baubap.com/prestamos-urgentes,2026-12-24T16:14:09+00:00,200,https://www.baubap.com/prestamos-urgentes
+MX-07-P7M-11,MX,Baubap,https://www.baubap.com/dondepagar,2026-12-24T16:14:10+00:00,200,https://www.baubap.com/dondepagar
+MX-07-P7M-13,MX,Baubap,https://registros.condusef.gob.mx/reca/tarjeta_nueva.php?pidact=144983&numreg=16161-999-040727%2F04-02846-1126,2026-12-24T16:14:12+00:00,200,https://registros.condusef.gob.mx/reca/tarjeta_nueva.php?pidact=144983&numreg=16161-999-040727%2F04-02846-1126
+MX-07-P7M-15,MX,Baubap,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/144983c.pdf,2026-12-24T16:14:14+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/144983c.pdf
+MX-07-P7M-16,MX,Baubap,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/512367a.pdf,2026-12-24T16:14:14+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/512367a.pdf
+MX-20-P7M-11,MX,Lanu,https://api.lanu.mx/web/public/config/calculator,2026-12-24T16:16:52+00:00,200,https://api.lanu.mx/web/public/config/calculator
+MX-20-P7M-12,MX,Lanu,https://api.lanu.mx/web/public/config/calculator/available-terms,2026-12-24T16:16:52+00:00,200,https://api.lanu.mx/web/public/config/calculator/available-terms
+MX-20-P7M-13,MX,Lanu,https://api.lanu.mx/web/public/content-store/content/translations-tree/translations,2026-12-24T16:16:52+00:00,200,https://api.lanu.mx/web/public/content-store/content/translations-tree/translations
+MX-24-P7M-11,MX,Prestomin,https://api.prestomin.mx/web/public/config/calculator,2026-12-24T16:16:52+00:00,200,https://api.prestomin.mx/web/public/config/calculator
+MX-24-P7M-12,MX,Prestomin,https://api.prestomin.mx/web/public/config/calculator/available-terms,2026-12-24T16:16:52+00:00,200,https://api.prestomin.mx/web/public/config/calculator/available-terms
+MX-24-P7M-13,MX,Prestomin,https://api.prestomin.mx/web/public/content-store/content/translations-tree/translations,2026-12-24T16:16:53+00:00,200,https://api.prestomin.mx/web/public/content-store/content/translations-tree/translations
+MX-15-P7M-12,MX,Dineria,https://api.dineria.mx/web/public/config/calculator,2026-12-24T16:16:53+00:00,200,https://api.dineria.mx/web/public/config/calculator
+MX-15-P7M-13,MX,Dineria,https://api.dineria.mx/web/public/config/calculator/available-terms,2026-12-24T16:17:02+00:00,200,https://api.dineria.mx/web/public/config/calculator/available-terms
+MX-15-P7M-14,MX,Dineria,https://api.dineria.mx/web/public/content-store/content/translations-tree/translations,2026-12-24T16:17:02+00:00,200,https://api.dineria.mx/web/public/content-store/content/translations-tree/translations
+MX-13-W7M-1,MX,Credito365,https://credito-365.mx/,2026-12-24T16:19:12+00:00,Not exposed (search-rendered extract),https://credito-365.mx/
+MX-13-W7M-3,MX,Credito365,https://credito-365.mx/privacypolicy/,2026-12-24T16:19:12+00:00,Not exposed (search-rendered extract),https://credito-365.mx/privacypolicy/
+MX-13-W7M-4,MX,Credito365,https://credito-365.mx/contactos/,2026-12-24T16:19:12+00:00,Not exposed (search-rendered extract),https://credito-365.mx/contactos/
+MX-13-W7M-5,MX,Credito365,https://credito-365.mx/about-us/,2026-12-24T16:19:12+00:00,Not exposed (search-rendered extract),https://credito-365.mx/about-us/
+MX-13-W7M-6,MX,Credito365,https://credito-365.mx/terms-and-conditions/,2026-12-24T16:19:12+00:00,Not exposed (search-rendered extract),https://credito-365.mx/terms-and-conditions/
+MX-13-W7M-7,MX,Credito365,https://credito-365.mx/faq/,2026-12-24T16:19:12+00:00,Not exposed (search-rendered extract),https://credito-365.mx/faq/
+MX-29-W7M-1,MX,Toya,https://toya.mx/,2026-12-24T16:20:45+00:00,Not exposed (search-rendered extract),https://toya.mx/
+MX-29-W7M-2,MX,Toya,https://toya.mx/faq,2026-12-24T16:20:45+00:00,Not exposed (search-rendered extract),https://toya.mx/faq
+MX-29-W7M-4,MX,Toya,https://toya.mx/repayment,2026-12-24T16:20:45+00:00,Not exposed (search-rendered extract),https://toya.mx/repayment
+MX-02-W7M-1,MX,AvaFin,https://www.avafin.mx/prestamos/contrato-prestamo-rapido,2026-12-24T16:20:45+00:00,Not exposed (search-rendered extract),https://www.avafin.mx/prestamos/contrato-prestamo-rapido
+MX-01-P7M2-1,MX,Alvos,https://www.alvos.mx/preguntas-frecuentes,2026-12-24T16:25:47+00:00,200,https://www.alvos.mx/preguntas-frecuentes
+MX-01-P7M2-2,MX,Alvos,https://www.alvos.mx/prestamos-personales,2026-12-24T16:25:47+00:00,200,https://www.alvos.mx/prestamos-personales
+MX-01-P7M2-3,MX,Alvos,https://www.alvos.mx/microcreditos,2026-12-24T16:26:08+00:00,200,https://www.alvos.mx/microcreditos
+MX-01-P7M2-4,MX,Alvos,https://www.alvos.mx/terminos-y-condiciones,2026-12-24T16:26:08+00:00,200,https://www.alvos.mx/terminos-y-condiciones
+MX-01-P7M2-5,MX,Alvos,https://www.alvos.mx/sobre-nosotros,2026-12-24T16:26:08+00:00,200,https://www.alvos.mx/sobre-nosotros
+MX-01-P7M2-6,MX,Alvos,https://www.alvos.mx/aviso-de-privacidad,2026-12-24T16:26:08+00:00,200,https://www.alvos.mx/aviso-de-privacidad
+MX-01-P7M2-7,MX,Alvos,https://www.alvos.mx/,2026-12-24T16:26:08+00:00,200,https://www.alvos.mx/
+MX-01-P7M2-8,MX,Alvos,https://www.alvos.mx/prestamos-sin-aval,2026-12-24T16:26:08+00:00,200,https://www.alvos.mx/prestamos-sin-aval
+MX-04-W7M2-1,MX,BanCoppel,https://www.bancoppel.com/prestamo-personal/,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://www.bancoppel.com/prestamo-personal/
+MX-04-W7M2-2,MX,BanCoppel,https://www.bancoppel.com/imagenes/1001/pdf.php?id=4836a6a5,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://www.bancoppel.com/imagenes/1001/pdf.php?id=4836a6a5
+MX-04-W7M2-3,MX,BanCoppel,https://www.bancoppel.com/imagenes/1001/pdf.php?id=4534a01e,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://www.bancoppel.com/imagenes/1001/pdf.php?id=4534a01e
+MX-04-W7M2-4,MX,BanCoppel,https://centrodeayuda.bancoppel.com/hc/es/articles/360053834853--C%C3%B3mo-solicito-un-Pre-stamo-Personal,2026-12-24T16:28:01+00:00,Not exposed (search-rendered extract),https://centrodeayuda.bancoppel.com/hc/es/articles/360053834853--C%C3%B3mo-solicito-un-Pre-stamo-Personal
+MX-04-W7M2-5,MX,BanCoppel,https://www.bancoppel.com/acerca_bancoppel/aviso.html,2026-12-24T16:30:45+00:00,Not exposed (search-rendered extract),https://www.bancoppel.com/acerca_bancoppel/aviso.html
+MX-04-W7M2-6,MX,BanCoppel,https://www.bancoppel.com/pdf/Aviso_Privacidad.pdf,2026-12-24T16:30:45+00:00,Not exposed (search-rendered extract),https://www.bancoppel.com/pdf/Aviso_Privacidad.pdf
+MX-04-W7M2-7,MX,BanCoppel,https://www.bancoppel.com/b/aviso_privacidad_usuarios/Aviso_de_Privacidad_Clientes_DIC_2022.html,2026-12-24T16:30:45+00:00,Not exposed (search-rendered extract),https://www.bancoppel.com/b/aviso_privacidad_usuarios/Aviso_de_Privacidad_Clientes_DIC_2022.html
+MX-06-P7M2-1,MX,Banorte,https://www.banorte.com/dam/jcr%3Aff6da9ea-3f2c-43f5-82bf-abb90c4cc776/FORMATO%20CR%C3%89DITO%20PERSONAL%20COMISIONES.pdf,2026-12-24T16:25:48+00:00,200,https://www.banorte.com/dam/jcr%3Aff6da9ea-3f2c-43f5-82bf-abb90c4cc776/FORMATO%20CR%C3%89DITO%20PERSONAL%20COMISIONES.pdf
+MX-06-P7M2-11,MX,Banorte,https://www.banorte.com/dam/jcr:18642fec-57f9-47d2-935f-bbca6adc7485/COSTOS-Y-COMISIONES-CP-PERSONAL.pdf,2026-12-24T16:26:27+00:00,200,https://www.banorte.com/dam/jcr:18642fec-57f9-47d2-935f-bbca6adc7485/COSTOS-Y-COMISIONES-CP-PERSONAL.pdf
+MX-06-P7M2-13,MX,Banorte,https://www.banorte.com/dam/jcr:a4481a2e-ce57-482c-9e08-47b175be5b82/Banorte-Credito-Personal-clausulado.pdf,2026-12-24T16:26:28+00:00,200,https://www.banorte.com/dam/jcr:a4481a2e-ce57-482c-9e08-47b175be5b82/Banorte-Credito-Personal-clausulado.pdf
+MX-06-P7M2-14,MX,Banorte,https://www.banorte.com/dam/jcr:1de6c500-2d63-453f-b159-8423493b594a/Banorte-Credito-Personal-caratula.pdf,2026-12-24T16:26:28+00:00,200,https://www.banorte.com/dam/jcr:1de6c500-2d63-453f-b159-8423493b594a/Banorte-Credito-Personal-caratula.pdf
+MX-06-P7M2-16,MX,Banorte,https://www.banorte.com/dam/jcr:fa33251d-e7a2-4a32-8dca-f0a406f927ec/Banorte-Credito-Personal-solicitud.pdf,2026-12-24T16:26:28+00:00,200,https://www.banorte.com/dam/jcr:fa33251d-e7a2-4a32-8dca-f0a406f927ec/Banorte-Credito-Personal-solicitud.pdf
+MX-06-P7M2-2,MX,Banorte,https://www.banorte.com/Personal/Credito-Personal-Banorte,2026-12-24T16:25:48+00:00,200,https://www.banorte.com/Personal/Credito-Personal-Banorte
+MX-06-P7M2-3,MX,Banorte,https://www.banorte.com/Personal/Credito-Personal-Banorte.html,2026-12-24T16:25:48+00:00,200,https://www.banorte.com/Personal/Credito-Personal-Banorte.html
+MX-06-P7M2-4,MX,Banorte,https://www.banorte.com/dam/jcr%3A991cc7c0-554c-4059-8f28-be3137b0d7ba/Credito-Personal.pdf,2026-12-24T16:25:48+00:00,200,https://www.banorte.com/dam/jcr%3A991cc7c0-554c-4059-8f28-be3137b0d7ba/Credito-Personal.pdf
+MX-06-P7M2-5,MX,Banorte,https://www.banorte.com/Personal/Credito-Personal-Banorte/Conoce-las-formas-de-pago-de-tu-Credito-Personal.html,2026-12-24T16:26:08+00:00,200,https://www.banorte.com/Personal/Credito-Personal-Banorte/Conoce-las-formas-de-pago-de-tu-Credito-Personal.html
+MX-06-P7M2-6,MX,Banorte,https://www.banorte.com/GFB/Aclaraciones-y-Reclamaciones.html,2026-12-24T16:26:08+00:00,200,https://www.banorte.com/GFB/Aclaraciones-y-Reclamaciones.html
+MX-06-P7M2-7,MX,Banorte,https://www.banorte.com/GFB/Aviso-de-Privacidad-Integral.html,2026-12-24T16:26:08+00:00,200,https://www.banorte.com/GFB/Aviso-de-Privacidad-Integral.html
+MX-06-P7M2-8,MX,Banorte,https://www.banorte.com/Personal/Credito-Personal-Banorte/Recomendaciones.html,2026-12-24T16:26:08+00:00,200,https://www.banorte.com/Personal/Credito-Personal-Banorte/Recomendaciones.html
+MX-08-P7M2-1,MX,BBVA México,https://www.bbva.mx/personas/aviso-de-privacidad,2026-12-24T16:25:48+00:00,200,https://www.bbva.mx/personas/aviso-de-privacidad.html
+MX-08-P7M2-2,MX,BBVA México,https://www.bbva.mx/content/dam/public-web/mexico/documents/18-sep/personas/creditos/prestamos-personales/ppi/Ficha_PPI.pdf,2026-12-24T16:25:48+00:00,200,https://www.bbva.mx/content/dam/public-web/mexico/documents/18-sep/personas/creditos/prestamos-personales/ppi/Ficha_PPI.pdf
+MX-08-P7M2-3,MX,BBVA México,https://www.bbva.mx/personas/productos/creditos/prestamos-personales/prestamo-personal-inmediato.html,2026-12-24T16:25:49+00:00,200,https://www.bbva.mx/personas/productos/creditos/prestamos-personales/prestamo-personal-inmediato.html
+MX-08-P7M2-4,MX,BBVA México,https://www.bbva.mx/content/dam/public-web/mexico/documents/personas/creditos/prestamos-personales/ppi/Caratula_PPI.pdf,2026-12-24T16:26:08+00:00,200,https://www.bbva.mx/content/dam/public-web/mexico/documents/personas/creditos/prestamos-personales/ppi/Caratula_PPI.pdf
+MX-08-P7M2-5,MX,BBVA México,https://www.bbva.mx/personas/centro-de-ayuda/aclaraciones.html,2026-12-24T16:26:08+00:00,200,https://www.bbva.mx/personas/centro-de-ayuda/aclaraciones.html
+MX-08-P7M2-6,MX,BBVA México,https://www.bbva.mx/content/dam/public-web/mexico/documents/personas/creditos/prestamos-personales/ppi/AvisoModificacion_Contrato_PPI_V091024.pdf,2026-12-24T16:26:08+00:00,200,https://www.bbva.mx/content/dam/public-web/mexico/documents/personas/creditos/prestamos-personales/ppi/AvisoModificacion_Contrato_PPI_V091024.pdf
+MX-08-P7M2-7,MX,BBVA México,https://www.bbva.mx/content/dam/public-web/mexico/documents/personas/creditos/prestamos-personales/ppi/Contrato_PPI.pdf,2026-12-24T16:26:08+00:00,200,https://www.bbva.mx/content/dam/public-web/mexico/documents/personas/creditos/prestamos-personales/ppi/Contrato_PPI.pdf
+MX-08-P7M2-8,MX,BBVA México,https://www.bbva.mx/content/dam/public-web/mexico/documents/personas/creditos/prestamos-personales/ppi/Solicitud_de_credito_CONDUSEF.pdf,2026-12-24T16:26:08+00:00,200,https://www.bbva.mx/content/dam/public-web/mexico/documents/personas/creditos/prestamos-personales/ppi/Solicitud_de_credito_CONDUSEF.pdf
+MX-10-P7M2-1,MX,Credilikeme,https://www.credi.mx/prestamos-personales/,2026-12-24T16:25:47+00:00,200,https://www.credi.mx/prestamos-personales/
+MX-10-P7M2-2,MX,Credilikeme,https://www.credi.mx/docs/Contrato.pdf,2026-12-24T16:25:48+00:00,200,https://www.credi.mx/docs/Contrato.pdf
+MX-10-P7M2-3,MX,Credilikeme,https://www.credi.mx/privacidad/,2026-12-24T16:25:48+00:00,200,https://www.credi.mx/privacidad/
+MX-10-P7M2-4,MX,Credilikeme,https://www.credi.mx/subsite/info/faq/,2026-12-24T16:25:48+00:00,200,https://www.credi.mx/subsite/info/faq/
+MX-10-P7M2-5,MX,Credilikeme,https://www.credi.mx/cat/,2026-12-24T16:25:48+00:00,200,https://www.credi.mx/cat/
+MX-10-P7M2-6,MX,Credilikeme,https://www.credi.mx/assets/pdf/UNE_CONDUSEF_Credilikeme.pdf,2026-12-24T16:25:48+00:00,200,https://www.credi.mx/assets/pdf/UNE_CONDUSEF_Credilikeme.pdf
+MX-10-P7M2-7,MX,Credilikeme,https://www.credi.mx/_astro/cat.astro_astro_type_script_index_0_lang.C-kIF-O0.js,2026-12-24T16:29:15+00:00,200,https://www.credi.mx/_astro/cat.astro_astro_type_script_index_0_lang.C-kIF-O0.js
+MX-11-P7M2-1,MX,CrediPleno,https://credipleno.mx/,2026-12-24T16:25:48+00:00,200,https://credipleno.mx/
+MX-11-P7M2-2,MX,CrediPleno,https://credipleno.mx/sobre-nosotros,2026-12-24T16:25:48+00:00,200,https://credipleno.mx/sobre-nosotros
+MX-11-P7M2-3,MX,CrediPleno,https://credipleno.mx/terminos-y-condiciones,2026-12-24T16:25:48+00:00,200,https://credipleno.mx/terminos-y-condiciones
+MX-11-P7M2-4,MX,CrediPleno,https://credipleno.mx/aviso-de-privacidad,2026-12-24T16:26:09+00:00,200,https://credipleno.mx/aviso-de-privacidad
+MX-11-P7M2-5,MX,CrediPleno,https://credipleno.mx/como-pagar,2026-12-24T16:33:44+00:00,200,https://credipleno.mx/como-pagar
+MX-12-P7M2-1,MX,Creditea,https://www.creditea.mx/precios,2026-12-24T16:25:48+00:00,200,https://www.creditea.mx/precios
+MX-12-P7M2-2,MX,Creditea,https://www.creditea.mx/preguntas-frecuentes,2026-12-24T16:25:48+00:00,200,https://www.creditea.mx/preguntas-frecuentes
+MX-12-P7M2-3,MX,Creditea,https://www.creditea.mx/politica-y-aviso-de-privacidad,2026-12-24T16:25:48+00:00,200,https://www.creditea.mx/politica-y-aviso-de-privacidad
+MX-12-P7M2-4,MX,Creditea,https://www.creditea.mx/prestamos-personales,2026-12-24T16:25:48+00:00,200,https://www.creditea.mx/prestamos-personales
+MX-12-P7M2-5,MX,Creditea,https://www.creditea.mx/terminos-y-condiciones,2026-12-24T16:25:48+00:00,200,https://www.creditea.mx/terminos-y-condiciones
+MX-12-P7M2-6,MX,Creditea,https://www.creditea.mx/,2026-12-24T16:26:10+00:00,200,https://www.creditea.mx/
+MX-12-P7M2-7,MX,Creditea,https://www.creditea.mx/sobre-nosotros,2026-12-24T16:26:28+00:00,200,https://www.creditea.mx/sobre-nosotros
+MX-14-P7M2-1,MX,CrediVenus,https://credivenus.mx/,2026-12-24T16:25:48+00:00,200,https://credivenus.mx/
+MX-14-P7M2-2,MX,CrediVenus,https://credivenus.mx/terminos-y-condiciones,2026-12-24T16:25:48+00:00,200,https://credivenus.mx/terminos-y-condiciones
+MX-14-P7M2-3,MX,CrediVenus,https://credivenus.mx/aviso-de-privacidad,2026-12-24T16:26:09+00:00,200,https://credivenus.mx/aviso-de-privacidad
+MX-14-P7M2-4,MX,CrediVenus,https://credivenus.mx/como-pagar,2026-12-24T16:33:44+00:00,200,https://credivenus.mx/como-pagar
+MX-14-P7M2-5,MX,CrediVenus,https://credivenus.mx/sobre-nosotros,2026-12-24T16:33:45+00:00,200,https://credivenus.mx/sobre-nosotros
+MX-17-P7M2-1,MX,HSBC México,https://www.hsbc.com.mx/creditos/personales/personal/,2026-12-24T16:25:49+00:00,200,https://www.hsbc.com.mx/creditos/personales/personal/
+MX-17-P7M2-13,MX,HSBC México,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/caratula_cred_personal_revolvente.pdf,2026-12-24T16:26:27+00:00,200,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/caratula_cred_personal_revolvente.pdf
+MX-17-P7M2-14,MX,HSBC México,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/tarifas_comisiones_cred_personal.pdf,2026-12-24T16:26:27+00:00,200,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/tarifas_comisiones_cred_personal.pdf
+MX-17-P7M2-15,MX,HSBC México,https://www.hsbc.com.mx/contacto/aclaraciones/,2026-12-24T16:26:28+00:00,200,https://www.hsbc.com.mx/contacto/aclaraciones/
+MX-17-P7M2-2,MX,HSBC México,https://www.hsbc.com.mx/aviso-de-privacidad/,2026-12-24T16:26:09+00:00,200,https://www.hsbc.com.mx/aviso-de-privacidad/
+MX-17-P7M2-3,MX,HSBC México,https://www.hsbc.com.mx/comisiones/,2026-12-24T16:26:09+00:00,200,https://www.hsbc.com.mx/creditos/personales/condiciones-generales/
+MX-17-P7M2-4,MX,HSBC México,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/folleto_digital_personal.pdf,2026-12-24T16:26:27+00:00,200,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/folleto_digital_personal.pdf
+MX-17-P7M2-5,MX,HSBC México,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/personal/guia_credito_personal.pdf,2026-12-24T16:26:27+00:00,200,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/personal/guia_credito_personal.pdf
+MX-17-P7M2-6,MX,HSBC México,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/personal/contrato.pdf,2026-12-24T16:26:27+00:00,200,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/personal/contrato.pdf
+MX-17-P7M2-7,MX,HSBC México,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/personal/promo_comisiones.pdf,2026-12-24T16:26:27+00:00,200,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/personal/promo_comisiones.pdf
+MX-17-P7M2-8,MX,HSBC México,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/personal/aspecto_cred_pfs.pdf,2026-12-24T16:26:27+00:00,200,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/creditos/personal/aspecto_cred_pfs.pdf
+MX-17-P7M2-9,MX,HSBC México,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/aviso_privacidad.pdf,2026-12-24T16:26:27+00:00,200,https://www.hsbc.com.mx/content/dam/hsbc/mx/documents/aviso_privacidad.pdf
+MX-18-P7M2-1,MX,Kueski,https://www.kueski.com/prestamos-personales,2026-12-24T16:25:48+00:00,200,https://www.kueski.com/prestamos-personales
+MX-18-P7M2-2,MX,Kueski,https://www.kueski.com/,2026-12-24T16:26:11+00:00,200,https://www.kueski.com/
+MX-18-W7M2-1,MX,Kueski,https://preguntas.frecuentes.kueski.com/hc/es/articles/12325086556059-CAT,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://preguntas.frecuentes.kueski.com/hc/es/articles/12325086556059-CAT
+MX-18-W7M2-10,MX,Kueski,https://preguntas.frecuentes.kueski.com/hc/es/articles/57316903969307--C%C3%B3mo-y-d%C3%B3nde-puedo-pagar,2026-12-24T16:32:03+00:00,Not exposed (search-rendered extract),https://preguntas.frecuentes.kueski.com/hc/es/articles/57316903969307--C%C3%B3mo-y-d%C3%B3nde-puedo-pagar
+MX-18-W7M2-2,MX,Kueski,https://preguntas.frecuentes.kueski.com/hc/es/categories/360003897053-Pr%C3%A9stamos-Kueski,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://preguntas.frecuentes.kueski.com/hc/es/categories/360003897053-Pr%C3%A9stamos-Kueski
+MX-18-W7M2-3,MX,Kueski,https://www.kueski.com/aviso-de-privacidad,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://www.kueski.com/aviso-de-privacidad
+MX-18-W7M2-4,MX,Kueski,https://preguntas.frecuentes.kueski.com/hc/es/articles/12316696886555-Disposiciones-legales,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://preguntas.frecuentes.kueski.com/hc/es/articles/12316696886555-Disposiciones-legales
+MX-18-W7M2-5,MX,Kueski,https://preguntas.frecuentes.kueski.com/hc/es/articles/14918251859355-T%C3%A9rminos-y-condiciones-para-el-uso-del-cr%C3%A9dito-simple-otorgado-Kueski,2026-12-24T16:28:01+00:00,Not exposed (search-rendered extract),https://preguntas.frecuentes.kueski.com/hc/es/articles/14918251859355-T%C3%A9rminos-y-condiciones-para-el-uso-del-cr%C3%A9dito-simple-otorgado-Kueski
+MX-18-W7M2-6,MX,Kueski,https://preguntas.frecuentes.kueski.com/hc/es/articles/59257886324123--Qu%C3%A9-comisiones-aplican-si-me-atraso,2026-12-24T16:28:01+00:00,Not exposed (search-rendered extract),https://preguntas.frecuentes.kueski.com/hc/es/articles/59257886324123--Qu%C3%A9-comisiones-aplican-si-me-atraso
+MX-18-W7M2-7,MX,Kueski,https://preguntas.frecuentes.kueski.com/hc/es/articles/12385430001563-AVISO-DE-PRIVACIDAD-INTEGRAL-PARA-CLIENTES-Y-USUARIOS-DE-KUESKI-SAPI-DE-CV-SOFOM-ENR-,2026-12-24T16:31:53+00:00,Not exposed (search-rendered extract),https://preguntas.frecuentes.kueski.com/hc/es/articles/12385430001563-AVISO-DE-PRIVACIDAD-INTEGRAL-PARA-CLIENTES-Y-USUARIOS-DE-KUESKI-SAPI-DE-CV-SOFOM-ENR-
+MX-19-P7M2-1,MX,LanaClick,https://lanaclick.mx/,2026-12-24T16:25:48+00:00,200,https://lanaclick.mx/
+MX-19-P7M2-2,MX,LanaClick,https://lanaclick.mx/terminos-y-condiciones,2026-12-24T16:25:48+00:00,200,https://lanaclick.mx/terminos-y-condiciones
+MX-19-P7M2-3,MX,LanaClick,https://lanaclick.mx/aviso-de-privacidad,2026-12-24T16:26:10+00:00,200,https://lanaclick.mx/aviso-de-privacidad
+MX-19-P7M2-4,MX,LanaClick,https://lanaclick.mx/como-pagar,2026-12-24T16:33:44+00:00,200,https://lanaclick.mx/como-pagar
+MX-19-P7M2-5,MX,LanaClick,https://lanaclick.mx/sobre-nosotros,2026-12-24T16:33:45+00:00,200,https://lanaclick.mx/sobre-nosotros
+MX-22-P7M2-1,MX,Lime24,https://www.lime24.mx/documents,2026-12-24T16:25:48+00:00,200,https://www.lime24.mx/documents
+MX-22-P7M2-10,MX,Lime24,https://www.lime24.mx/responsibility,2026-12-24T16:26:28+00:00,200,https://www.lime24.mx/responsibility
+MX-22-P7M2-2,MX,Lime24,https://www.lime24.mx/question-answer,2026-12-24T16:25:49+00:00,200,https://www.lime24.mx/question-answer
+MX-22-P7M2-3,MX,Lime24,https://www.lime24.mx/,2026-12-24T16:25:49+00:00,200,https://www.lime24.mx/
+MX-22-P7M2-4,MX,Lime24,https://www.lime24.mx/assets/documents/Terminos_y_Condiciones_LIMEMX_24.pdf,2026-12-24T16:25:49+00:00,200,https://www.lime24.mx/assets/documents/Terminos_y_Condiciones_LIMEMX_24.pdf
+MX-22-P7M2-5,MX,Lime24,https://www.lime24.mx/assets/documents/Aviso_de_Privacidad_Programa_de_Cumplimiento_Forzoso_LIMEMX_24.pdf,2026-12-24T16:25:49+00:00,200,https://www.lime24.mx/assets/documents/Aviso_de_Privacidad_Programa_de_Cumplimiento_Forzoso_LIMEMX_24.pdf
+MX-22-P7M2-6,MX,Lime24,https://www.lime24.mx/about,2026-12-24T16:26:12+00:00,200,https://www.lime24.mx/about
+MX-22-P7M2-7,MX,Lime24,https://www.lime24.mx/how-it-works,2026-12-24T16:26:28+00:00,200,https://www.lime24.mx/how-it-works
+MX-22-P7M2-8,MX,Lime24,https://www.lime24.mx/payment-extension,2026-12-24T16:26:28+00:00,200,https://www.lime24.mx/payment-extension
+MX-25-W7M2-1,MX,Provident México,https://www.provident.com.mx/beneficios-provident/prestamo-personal-provident,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://www.provident.com.mx/beneficios-provident/prestamo-personal-provident
+MX-25-W7M2-2,MX,Provident México,https://www.provident.com.mx/beneficios-provident/calculadora-prestamo,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://www.provident.com.mx/beneficios-provident/calculadora-prestamo
+MX-25-W7M2-3,MX,Provident México,https://www.provident.com.mx/privacidad,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://www.provident.com.mx/privacidad
+MX-25-W7M2-4,MX,Provident México,https://www.provident.com.mx/terminos-de-uso,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://www.provident.com.mx/terminos-de-uso
+MX-25-W7M2-5,MX,Provident México,https://www.provident.com.mx,2026-12-24T16:27:28+00:00,Not exposed (search-rendered extract),https://www.provident.com.mx
+MX-25-W7M2-6,MX,Provident México,https://www.provident.com.mx/prestamos,2026-12-24T16:27:28+00:00,Not exposed (search-rendered extract),https://www.provident.com.mx/prestamos
+MX-25-W7M2-7,MX,Provident México,https://www.provident.com.mx/prestamo-que-hoy-decides-hoy-recibes-nc/quienes-somos,2026-12-24T16:28:01+00:00,Not exposed (search-rendered extract),https://www.provident.com.mx/prestamo-que-hoy-decides-hoy-recibes-nc/quienes-somos
+MX-27-P7M2-1,MX,Santander,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:2e219614-e732-4b3e-a9dd-1f8a194b371e/original/as/MX.OB.LOAN.CONTRATO.pdf,2026-12-24T16:27:40+00:00,200,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:2e219614-e732-4b3e-a9dd-1f8a194b371e/original/as/MX.OB.LOAN.CONTRATO.pdf
+MX-27-P7M2-2,MX,Santander,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:8421ed8a-043e-4b46-a87e-6e374a281d4a/original/as/oferta-consumo-portabilidad-de-nomina.pdf,2026-12-24T16:27:41+00:00,200,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:8421ed8a-043e-4b46-a87e-6e374a281d4a/original/as/oferta-consumo-portabilidad-de-nomina.pdf
+MX-27-W7M2-1,MX,Santander,https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-personales/credito-personal-santander/,2026-12-24T16:27:14+00:00,Not exposed (search-rendered extract),https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-personales/credito-personal-santander/
+MX-27-W7M2-2,MX,Santander,https://www.santander.com.mx/personas/creditos-personales/credito24x7-efectivo.html,2026-12-24T16:27:28+00:00,Not exposed (search-rendered extract),https://www.santander.com.mx/personas/creditos-personales/credito24x7-efectivo.html
+MX-27-W7M2-3,MX,Santander,https://www.santander.com.mx/personas/PDFDoc/Comisiones/TARIFAS-Y-COMISIONES-CONSUMO-12-25.pdf,2026-12-24T16:27:28+00:00,Not exposed (search-rendered extract),https://www.santander.com.mx/personas/PDFDoc/Comisiones/TARIFAS-Y-COMISIONES-CONSUMO-12-25.pdf
+MX-27-W7M2-4,MX,Santander,https://www.santander.com.mx/personas/PDFDoc/Comisiones/tarifas-comisiones-consumo.pdf,2026-12-24T16:27:28+00:00,Not exposed (search-rendered extract),https://www.santander.com.mx/personas/PDFDoc/Comisiones/tarifas-comisiones-consumo.pdf
+MX-27-W7M2-5,MX,Santander,https://www.santander.com.mx/personas/creditos-personales/pdf/Folleto_Electronico_Ago_25.pdf,2026-12-24T16:28:01+00:00,Not exposed (search-rendered extract),https://www.santander.com.mx/personas/creditos-personales/pdf/Folleto_Electronico_Ago_25.pdf
+MX-27-W7M2-6,MX,Santander,https://www.santander.com.mx/PDF/cntrts/jur-926-072024.pdf,2026-12-24T16:28:01+00:00,Not exposed (search-rendered extract),https://www.santander.com.mx/PDF/cntrts/jur-926-072024.pdf
+MX-27-W7M2-7,MX,Santander,https://www.santander.com.mx/PDF/personas/AvisoPrivacidad.pdf,2026-12-24T16:28:01+00:00,Not exposed (search-rendered extract),https://www.santander.com.mx/PDF/personas/AvisoPrivacidad.pdf
+MX-28-P7M2-1,MX,Scotiabank,https://www.scotiabank.com.mx/personas/creditos/prestamos-personales/prestamo-personal-scotiabank.aspx,2026-12-24T16:25:49+00:00,200,https://www.scotiabank.com.mx/personas/creditos/prestamos-personales/prestamo-personal-scotiabank.aspx
+MX-28-P7M2-10,MX,Scotiabank,https://cdn.aglty.io/scotia-bank-mexico/pdf/transparencia/contrato-deposito-bancario/Contrato-Activas.pdf,2026-12-24T16:33:50+00:00,200,https://cdn.aglty.io/scotia-bank-mexico/pdf/transparencia/contrato-deposito-bancario/Contrato-Activas.pdf
+MX-28-P7M2-2,MX,Scotiabank,https://cdn.aglty.io/scotia-bank-mexico/pdf/transparencia/costos-comisiones/cardex-prestamo-personal.pdf,2026-12-24T16:25:51+00:00,200,https://cdn.aglty.io/scotia-bank-mexico/pdf/transparencia/costos-comisiones/cardex-prestamo-personal.pdf
+MX-28-P7M2-3,MX,Scotiabank,https://www.scotiabank.com.mx/transparencia/aviso-privacidad.aspx,2026-12-24T16:26:08+00:00,200,https://www.scotiabank.com.mx/transparencia/aviso-privacidad.aspx
+MX-28-P7M2-4,MX,Scotiabank,https://www.scotiabank.com.mx/transparencia/costos-comisiones.aspx,2026-12-24T16:26:08+00:00,200,https://www.scotiabank.com.mx/transparencia/costos-comisiones.aspx
+MX-28-P7M2-5,MX,Scotiabank,https://www.scotiabank.com.mx/transparencia/contratos-productos-servicios-bancarios.aspx,2026-12-24T16:26:09+00:00,200,https://www.scotiabank.com.mx/transparencia/contratos-productos-servicios-bancarios.aspx
+MX-28-P7M2-6,MX,Scotiabank,https://cdn.aglty.io/scotia-bank-mexico/pdf/personas/creditos/comisiones-prestamo-personal.pdf,2026-12-24T16:26:28+00:00,200,https://cdn.aglty.io/scotia-bank-mexico/pdf/personas/creditos/comisiones-prestamo-personal.pdf
+MX-28-P7M2-7,MX,Scotiabank,https://cdn.aglty.io/scotia-bank-mexico/pdf/personas/creditos/solicitud-prestamo-personal.pdf,2026-12-24T16:26:28+00:00,200,https://cdn.aglty.io/scotia-bank-mexico/pdf/personas/creditos/solicitud-prestamo-personal.pdf
+MX-28-P7M2-8,MX,Scotiabank,https://cdn.aglty.io/scotia-bank-mexico/pdf/personas/creditos/foe-prestamo-personal.pdf,2026-12-24T16:26:33+00:00,200,https://cdn.aglty.io/scotia-bank-mexico/pdf/personas/creditos/foe-prestamo-personal.pdf
+MX-28-P7M2-9,MX,Scotiabank,https://cdn.aglty.io/scotia-bank-mexico/pdf/transparencia/contrato-deposito-bancario/anexo-disposiciones-legales.pdf,2026-12-24T16:33:49+00:00,200,https://cdn.aglty.io/scotia-bank-mexico/pdf/transparencia/contrato-deposito-bancario/anexo-disposiciones-legales.pdf
+MX-30-P7M2-1,MX,TurboPeso,https://turbopeso.mx/,2026-12-24T16:25:49+00:00,200,https://turbopeso.mx/
+MX-30-P7M2-2,MX,TurboPeso,https://turbopeso.mx/terminos-y-condiciones,2026-12-24T16:25:49+00:00,200,https://turbopeso.mx/terminos-y-condiciones
+MX-30-P7M2-3,MX,TurboPeso,https://turbopeso.mx/aviso-de-privacidad,2026-12-24T16:26:09+00:00,200,https://turbopeso.mx/aviso-de-privacidad
+MX-30-P7M2-4,MX,TurboPeso,https://turbopeso.mx/sobre-nosotros,2026-12-24T16:33:44+00:00,200,https://turbopeso.mx/sobre-nosotros
+MX-30-P7M2-5,MX,TurboPeso,https://turbopeso.mx/como-pagar,2026-12-24T16:33:45+00:00,200,https://turbopeso.mx/como-pagar
+MX-31-P7M2-1,MX,Unimex,https://unimex.com.mx/service/prestamo-personal/,2026-12-24T16:25:50+00:00,200,https://unimex.com.mx/service/prestamo-personal/
+MX-31-P7M2-10,MX,Unimex,https://unimex.com.mx/finx/terminos-y-condiciones/,2026-12-24T16:26:11+00:00,200,https://unimex.com.mx/finx/terminos-y-condiciones/
+MX-31-P7M2-12,MX,Unimex,https://unimex.com.mx/finx/quienes-somos/,2026-12-24T16:26:11+00:00,200,https://unimex.com.mx/finx/quienes-somos/
+MX-31-P7M2-2,MX,Unimex,https://unimex.com.mx/finx/preguntas-frecuentas/,2026-12-24T16:25:50+00:00,200,https://unimex.com.mx/finx/preguntas-frecuentas/
+MX-31-P7M2-3,MX,Unimex,https://unimex.com.mx/finx/simulador-prestamo-personal/,2026-12-24T16:25:50+00:00,200,https://unimex.com.mx/finx/simulador-prestamo-personal/
+MX-31-P7M2-4,MX,Unimex,https://unimex.com.mx/finx/aviso-de-privacidad/,2026-12-24T16:26:11+00:00,200,https://unimex.com.mx/finx/aviso-de-privacidad/
+MX-31-P7M2-5,MX,Unimex,https://unimex.com.mx/finx/canales-de-pago/,2026-12-24T16:26:11+00:00,200,https://unimex.com.mx/finx/canales-de-pago/
+MX-31-P7M2-6,MX,Unimex,https://unimex.com.mx/finx/cat-costo-anual-total/,2026-12-24T16:26:11+00:00,200,https://unimex.com.mx/finx/cat-costo-anual-total/
+MX-31-P7M2-7,MX,Unimex,https://unimex.com.mx/finx/como-me-cobran-mi-credito/,2026-12-24T16:26:11+00:00,200,https://unimex.com.mx/finx/como-me-cobran-mi-credito/
+MX-31-P7M2-8,MX,Unimex,https://unimex.com.mx/finx/contrato/,2026-12-24T16:26:11+00:00,200,https://unimex.com.mx/finx/contrato/
+MX-31-P7M2-9,MX,Unimex,https://unimex.com.mx/finx/une/,2026-12-24T16:26:11+00:00,200,https://unimex.com.mx/finx/une/
+MX-32-P7M2-1,MX,VasXLana,https://vasxlana.mx/como-pagar,2026-12-24T16:25:49+00:00,200,https://vasxlana.mx/como-pagar
+MX-32-P7M2-2,MX,VasXLana,https://vasxlana.mx/,2026-12-24T16:25:49+00:00,200,https://vasxlana.mx/
+MX-32-P7M2-3,MX,VasXLana,https://vasxlana.mx/terminos-y-condiciones,2026-12-24T16:25:49+00:00,200,https://vasxlana.mx/terminos-y-condiciones
+MX-32-P7M2-4,MX,VasXLana,https://turbopeso.mx/aviso-de-privacidad,2026-12-24T16:26:09+00:00,200,https://turbopeso.mx/aviso-de-privacidad
+MX-32-P7M2-5,MX,VasXLana,https://vasxlana.mx/aviso-de-privacidad,2026-12-24T16:26:10+00:00,200,https://vasxlana.mx/aviso-de-privacidad
+MX-33-P7M2-1,MX,Vivus,https://www.vivus.com.mx/terminos-y-condiciones/,2026-12-24T16:25:49+00:00,200,https://www.vivus.com.mx/terminos-y-condiciones/
+MX-33-P7M2-2,MX,Vivus,https://www.vivus.com.mx/,2026-12-24T16:25:49+00:00,200,https://www.vivus.com.mx/
+MX-33-P7M2-3,MX,Vivus,https://www.vivus.com.mx/links/vivus_aviso,2026-12-24T16:25:50+00:00,200,https://www.vivus.com.mx/media/Aviso_de_Privacidad_para_Clientes.pdf
+MX-33-P7M2-4,MX,Vivus,https://www.vivus.com.mx/links/vivus_cond,2026-12-24T16:25:50+00:00,200,https://www.vivus.com.mx/media/Terminos_y_condiciones_VIVUS_BELVO.pdf
+MX-33-P7M2-5,MX,Vivus,https://www.vivus.com.mx/links/vivus_une,2026-12-24T16:25:50+00:00,200,https://www.vivus.com.mx/media/modeloavisoMODAVI14077-1162025-93035.pdf
+MX-33-P7M2-6,MX,Vivus,https://www.vivus.com.mx/sobre-nosotros/,2026-12-24T16:26:11+00:00,200,https://www.vivus.com.mx/sobre-nosotros/
+MX-33-P7M2-7,MX,Vivus,https://www.vivus.com.mx/comofunciona/,2026-12-24T16:26:28+00:00,200,https://www.vivus.com.mx/comofunciona/
+MX-01-REG7-1,MX,Alvos,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:30+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-01-REG7-2,MX,Alvos,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:30+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-02-REG7-1,MX,AvaFin,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:30+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-02-REG7-2,MX,AvaFin,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:31+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-02-REG7-3,MX,AvaFin,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:31+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-02-REG7-4,MX,AvaFin,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:31+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-02-REG7-5,MX,AvaFin,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14073,2026-12-24T16:21:01+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14073
+MX-02-REG7-6,MX,AvaFin,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:26:06+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-03-RECA7-1,MX,Banco Azteca,https://registros.condusef.gob.mx/reca/busqueda.php?page=1&limit=50&sector=reca&search_type=simple&q=Banco+Azteca,2026-12-24T16:23:15+00:00,200,https://registros.condusef.gob.mx/reca/busqueda.php?page=1&limit=50&sector=reca&search_type=simple&q=Banco+Azteca
+MX-03-RECA7-2,MX,Banco Azteca,https://registros.condusef.gob.mx/reca/busqueda.php?page=1&limit=50&sector=reca&search_type=simple&q=Credimax,2026-12-24T16:23:15+00:00,200,https://registros.condusef.gob.mx/reca/busqueda.php?page=1&limit=50&sector=reca&search_type=simple&q=Credimax
+MX-03-RECA7-3,MX,Banco Azteca,https://registros.condusef.gob.mx/reca/busqueda.php?page=1&limit=50&sector=reca&search_type=simple&q=Credimax+Efectivo,2026-12-24T16:23:44+00:00,200,https://registros.condusef.gob.mx/reca/busqueda.php?page=1&limit=50&sector=reca&search_type=simple&q=Credimax+Efectivo
+MX-03-RECA7-4,MX,Banco Azteca,https://registros.condusef.gob.mx/reca/tarjeta_nueva.php?pidact=145173&numreg=0350-439-025311%2F13-02948-1226,2026-12-24T16:24:11+00:00,200,https://registros.condusef.gob.mx/reca/tarjeta_nueva.php?pidact=145173&numreg=0350-439-025311%2F13-02948-1226
+MX-03-REG7-1,MX,Banco Azteca,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:31+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-03-REG7-2,MX,Banco Azteca,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=350,2026-12-24T16:21:01+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=350
+MX-04-REG7-1,MX,BanCoppel,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:32+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-04-REG7-2,MX,BanCoppel,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=1654,2026-12-24T16:21:03+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=1654
+MX-06-REG7-1,MX,Banorte,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:32+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-06-REG7-2,MX,Banorte,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=351,2026-12-24T16:21:04+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=351
+MX-07-REG7-1,MX,Baubap,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:32+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-07-REG7-2,MX,Baubap,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=16161,2026-12-24T16:21:05+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=16161
+MX-08-REG7-1,MX,BBVA México,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:33+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-08-REG7-2,MX,BBVA México,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:50+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-08-REG7-3,MX,BBVA México,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:26:05+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-08-REG7-4,MX,BBVA México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=305,2026-12-24T16:26:11+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=305
+MX-10-REG7-1,MX,Credilikeme,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:33+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-10-REG7-2,MX,Credilikeme,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:33+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-10-REG7-3,MX,Credilikeme,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=10176,2026-12-24T16:21:06+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=10176
+MX-11-REG7-1,MX,CrediPleno,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:33+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-11-REG7-2,MX,CrediPleno,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:33+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-11-REG7-3,MX,CrediPleno,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:34+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-12-REG7-1,MX,Creditea,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:34+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-12-REG7-2,MX,Creditea,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:34+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-12-REG7-3,MX,Creditea,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15228,2026-12-24T16:21:07+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15228
+MX-13-REG7-1,MX,Credito365,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:35+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-13-REG7-2,MX,Credito365,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:35+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-13-REG7-3,MX,Credito365,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:35+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-13-REG7-4,MX,Credito365,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:52+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-14-REG7-1,MX,CrediVenus,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:35+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-14-REG7-2,MX,CrediVenus,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:35+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-14-REG7-3,MX,CrediVenus,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:35+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-15-REG7-1,MX,Dineria,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:36+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-15-REG7-2,MX,Dineria,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:36+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-15-REG7-3,MX,Dineria,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:36+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-15-REG7-4,MX,Dineria,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:53+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-17-REG7-1,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:36+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-17-REG7-10,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14775,2026-12-24T16:21:15+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14775
+MX-17-REG7-11,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14764,2026-12-24T16:21:16+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14764
+MX-17-REG7-12,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14763,2026-12-24T16:21:17+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14763
+MX-17-REG7-13,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14761,2026-12-24T16:21:18+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14761
+MX-17-REG7-14,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14765,2026-12-24T16:21:19+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14765
+MX-17-REG7-15,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14767,2026-12-24T16:21:20+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14767
+MX-17-REG7-16,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14768,2026-12-24T16:21:21+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14768
+MX-17-REG7-17,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14769,2026-12-24T16:21:22+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14769
+MX-17-REG7-18,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14770,2026-12-24T16:21:23+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14770
+MX-17-REG7-19,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14771,2026-12-24T16:21:24+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14771
+MX-17-REG7-2,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=310,2026-12-24T16:21:08+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=310
+MX-17-REG7-20,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14772,2026-12-24T16:21:25+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14772
+MX-17-REG7-21,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14773,2026-12-24T16:21:26+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14773
+MX-17-REG7-22,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15174,2026-12-24T16:21:27+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15174
+MX-17-REG7-23,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14774,2026-12-24T16:21:28+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14774
+MX-17-REG7-24,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14762,2026-12-24T16:21:29+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14762
+MX-17-REG7-25,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15175,2026-12-24T16:21:30+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15175
+MX-17-REG7-26,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=16740,2026-12-24T16:21:31+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=16740
+MX-17-REG7-27,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14766,2026-12-24T16:21:32+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14766
+MX-17-REG7-28,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=1019,2026-12-24T16:21:33+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=1019
+MX-17-REG7-29,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=866,2026-12-24T16:21:34+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=866
+MX-17-REG7-3,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=241,2026-12-24T16:21:09+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=241
+MX-17-REG7-4,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=92,2026-12-24T16:21:10+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=92
+MX-17-REG7-5,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14776,2026-12-24T16:21:11+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14776
+MX-17-REG7-6,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14777,2026-12-24T16:21:11+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14777
+MX-17-REG7-7,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14778,2026-12-24T16:21:13+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14778
+MX-17-REG7-8,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14779,2026-12-24T16:21:13+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14779
+MX-17-REG7-9,MX,HSBC México,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14780,2026-12-24T16:21:15+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14780
+MX-18-REG7-1,MX,Kueski,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:37+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-18-REG7-2,MX,Kueski,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=13093,2026-12-24T16:21:35+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=13093
+MX-19-REG7-1,MX,LanaClick,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:37+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-19-REG7-2,MX,LanaClick,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:37+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-19-REG7-3,MX,LanaClick,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:37+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-20-REG7-1,MX,Lanu,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:38+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-20-REG7-2,MX,Lanu,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:38+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-20-REG7-3,MX,Lanu,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:38+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-20-REG7-4,MX,Lanu,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=4832,2026-12-24T16:21:36+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=4832
+MX-22-REG7-1,MX,Lime24,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:38+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-22-REG7-2,MX,Lime24,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:38+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-22-REG7-3,MX,Lime24,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14990,2026-12-24T16:21:37+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14990
+MX-23-REG7-1,MX,MoneyMan,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:39+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-23-REG7-2,MX,MoneyMan,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:39+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-23-REG7-3,MX,MoneyMan,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15152,2026-12-24T16:21:38+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15152
+MX-23-REG7-4,MX,MoneyMan,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:26:04+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-23-REG7-5,MX,MoneyMan,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:26:04+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-24-REG7-1,MX,Prestomin,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:39+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-24-REG7-2,MX,Prestomin,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:39+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-24-REG7-3,MX,Prestomin,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:40+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-25-REG7-1,MX,Provident México,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:40+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-25-REG7-2,MX,Provident México,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:40+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-25-REG7-3,MX,Provident México,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:40+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-25-REG7-4,MX,Provident México,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:51+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-26-REG7-1,MX,Rayo Credit,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:40+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-26-REG7-2,MX,Rayo Credit,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:40+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-26-REG7-3,MX,Rayo Credit,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:41+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-26-REG7-4,MX,Rayo Credit,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:41+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-26-REG7-5,MX,Rayo Credit,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:53+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-26-REG7-6,MX,Rayo Credit,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15633,2026-12-24T16:21:39+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=15633
+MX-27-REG7-1,MX,Santander,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:41+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-27-REG7-2,MX,Santander,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=307,2026-12-24T16:21:40+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=307
+MX-28-REG7-1,MX,Scotiabank,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:42+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-28-REG7-2,MX,Scotiabank,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=319,2026-12-24T16:21:41+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=319
+MX-28-REG7-3,MX,Scotiabank,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=91,2026-12-24T16:21:42+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=91
+MX-28-REG7-4,MX,Scotiabank,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=1018,2026-12-24T16:21:43+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=1018
+MX-28-REG7-5,MX,Scotiabank,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=879,2026-12-24T16:21:44+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=879
+MX-29-REG7-1,MX,Toya,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:42+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-29-REG7-2,MX,Toya,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:42+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-29-REG7-3,MX,Toya,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:54+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-30-REG7-1,MX,TurboPeso,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:42+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-30-REG7-2,MX,TurboPeso,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:42+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-31-REG7-1,MX,Unimex,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:42+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-31-REG7-2,MX,Unimex,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:43+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-31-REG7-3,MX,Unimex,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:26:06+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-32-REG7-1,MX,VasXLana,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:43+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-32-REG7-2,MX,VasXLana,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:43+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-32-REG7-3,MX,VasXLana,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:43+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-33-REG7-1,MX,Vivus,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:43+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-33-REG7-2,MX,Vivus,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp,2026-12-24T16:20:44+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/pub/resulbusq.jsp
+MX-33-REG7-3,MX,Vivus,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14077,2026-12-24T16:21:45+00:00,200,https://webapps.condusef.gob.mx/SIPRES/jsp/home_publico.jsp?idins=14077
+MX-04-B7-PDF-4534a01e,MX,BanCoppel,https://www.bancoppel.com/imagenes/1001/pdf.php?id=4534a01e,2026-12-24T16:53:13+00:00,Not exposed (browser),https://www.bancoppel.com/imagenes/1001/pdf.php?id=4534a01e
+MX-04-B7-PDF-4536a3a3,MX,BanCoppel,https://www.bancoppel.com/imagenes/1001/pdf.php?id=4536a3a3,2026-12-24T16:53:47+00:00,Not exposed (browser),https://www.bancoppel.com/imagenes/1001/pdf.php?id=4536a3a3
+MX-27-B7-PDF-folleto,MX,Santander México,https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-personales/credito-personal-santander/,2026-12-24T16:55:40+00:00,Not exposed (browser),https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-personales/credito-personal-santander/
+MX-27-B7-PDF-tarifas,MX,Santander México,https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-personales/credito-personal-santander/,2026-12-24T16:55:42+00:00,Not exposed (browser),https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-personales/credito-personal-santander/
+MX-13-B7-contact,MX,Credito365,https://credito-365.mx/,2026-12-24T16:28:24+00:00,Not exposed (browser),https://credito-365.mx/
+MX-13-B7-faq,MX,Credito365,https://credito-365.mx/,2026-12-24T16:29:15+00:00,Not exposed (browser),https://credito-365.mx/
+MX-13-B7-home,MX,Credito365,https://credito-365.mx/,2026-12-24T16:28:24+00:00,Not exposed (browser),https://credito-365.mx/
+MX-13-B7-terms,MX,Credito365,https://credito-365.mx/,2026-12-24T16:29:15+00:00,Not exposed (browser),https://credito-365.mx/
+MX-29-B7-calc-2000,MX,Toya,https://toya.mx/,2026-12-24T16:29:15+00:00,Not exposed (browser),https://toya.mx/
+MX-29-B7-calc-S1-1000,MX,Toya,https://toya.mx/,2026-12-24T16:29:15+00:00,Not exposed (browser),https://toya.mx/
+MX-29-B7-calc-S2-3000,MX,Toya,https://toya.mx/,2026-12-24T16:29:15+00:00,Not exposed (browser),https://toya.mx/
+MX-29-B7-faq-expanded,MX,Toya,https://toya.mx/,2026-12-24T16:30:01+00:00,Not exposed (browser),https://toya.mx/
+MX-29-B7-faq,MX,Toya,https://toya.mx/,2026-12-24T16:30:01+00:00,Not exposed (browser),https://toya.mx/
+MX-29-B7-home,MX,Toya,https://toya.mx/,2026-12-24T16:29:15+00:00,Not exposed (browser),https://toya.mx/
+MX-29-B7-legal-cat,MX,Toya,https://toya.mx/,2026-12-24T16:29:15+00:00,Not exposed (browser),https://toya.mx/
+MX-20-B7-calc-S1-1000,MX,Lanu,https://www.lanu.mx/,2026-12-24T16:33:18+00:00,Not exposed (browser),https://www.lanu.mx/
+MX-20-B7-calc-S2-3000,MX,Lanu,https://www.lanu.mx/,2026-12-24T16:33:18+00:00,Not exposed (browser),https://www.lanu.mx/
+MX-20-B7-calc-S3-10000,MX,Lanu,https://www.lanu.mx/,2026-12-24T16:33:18+00:00,Not exposed (browser),https://www.lanu.mx/
+MX-20-B7-calc-S4-30000,MX,Lanu,https://www.lanu.mx/,2026-12-24T16:33:18+00:00,Not exposed (browser),https://www.lanu.mx/
+MX-20-B7-calc-min500,MX,Lanu,https://www.lanu.mx/,2026-12-24T16:33:18+00:00,Not exposed (browser),https://www.lanu.mx/
+MX-20-B7-faq-expanded,MX,Lanu,https://www.lanu.mx/,2026-12-24T16:33:33+00:00,Not exposed (browser),https://www.lanu.mx/
+MX-20-B7-faq,MX,Lanu,https://www.lanu.mx/,2026-12-24T16:33:33+00:00,Not exposed (browser),https://www.lanu.mx/
+MX-20-B7-home-default,MX,Lanu,https://www.lanu.mx/,2026-12-24T16:33:18+00:00,Not exposed (browser),https://www.lanu.mx/
+MX-24-B7-calc-S1-1000,MX,Prestomin,https://www.prestomin.mx/,2026-12-24T16:34:50+00:00,Not exposed (browser),https://www.prestomin.mx/
+MX-24-B7-calc-S2-3000,MX,Prestomin,https://www.prestomin.mx/,2026-12-24T16:34:50+00:00,Not exposed (browser),https://www.prestomin.mx/
+MX-24-B7-calc-S3-10000,MX,Prestomin,https://www.prestomin.mx/,2026-12-24T16:34:50+00:00,Not exposed (browser),https://www.prestomin.mx/
+MX-24-B7-calc-S4-30000,MX,Prestomin,https://www.prestomin.mx/,2026-12-24T16:34:50+00:00,Not exposed (browser),https://www.prestomin.mx/
+MX-24-B7-calc-default10000,MX,Prestomin,https://www.prestomin.mx/,2026-12-24T16:34:50+00:00,Not exposed (browser),https://www.prestomin.mx/
+MX-24-B7-faq,MX,Prestomin,https://www.prestomin.mx/,2026-12-24T16:34:57+00:00,Not exposed (browser),https://www.prestomin.mx/
+MX-24-B7-home,MX,Prestomin,https://www.prestomin.mx/,2026-12-24T16:34:50+00:00,Not exposed (browser),https://www.prestomin.mx/
+MX-24-B7-howto,MX,Prestomin,https://www.prestomin.mx/,2026-12-24T16:34:57+00:00,Not exposed (browser),https://www.prestomin.mx/
+MX-15-B7-banner-0pct,MX,Dineria,https://www.dineria.mx/,2026-12-24T16:36:16+00:00,Not exposed (browser),https://www.dineria.mx/
+MX-15-B7-calc-S1-1000,MX,Dineria,https://www.dineria.mx/,2026-12-24T16:36:16+00:00,Not exposed (browser),https://www.dineria.mx/
+MX-15-B7-calc-S2-3000,MX,Dineria,https://www.dineria.mx/,2026-12-24T16:36:16+00:00,Not exposed (browser),https://www.dineria.mx/
+MX-15-B7-calc-S4-30000,MX,Dineria,https://www.dineria.mx/,2026-12-24T16:36:16+00:00,Not exposed (browser),https://www.dineria.mx/
+MX-15-B7-calc-default10000,MX,Dineria,https://www.dineria.mx/,2026-12-24T16:36:16+00:00,Not exposed (browser),https://www.dineria.mx/
+MX-15-B7-home,MX,Dineria,https://www.dineria.mx/,2026-12-24T16:36:16+00:00,Not exposed (browser),https://www.dineria.mx/
+MX-15-B7-terms,MX,Dineria,https://www.dineria.mx/,2026-12-24T16:36:16+00:00,Not exposed (browser),https://www.dineria.mx/
+MX-23-B7-calculadora,MX,MoneyMan,https://www.moneyman.com.mx/calculadora-de-prestamos/,2026-12-24T16:37:31+00:00,Not exposed (browser),https://www.moneyman.com.mx/calculadora-de-prestamos/
+MX-23-B7-cat-modal,MX,MoneyMan,https://www.moneyman.com.mx/calculadora-de-prestamos/,2026-12-24T16:37:31+00:00,Not exposed (browser),https://www.moneyman.com.mx/calculadora-de-prestamos/
+MX-23-B7-home,MX,MoneyMan,https://www.moneyman.com.mx/calculadora-de-prestamos/,2026-12-24T16:37:31+00:00,Not exposed (browser),https://www.moneyman.com.mx/calculadora-de-prestamos/
+MX-02-B7-3000-amortizacion,MX,AvaFin,https://www.avafin.mx/,2026-12-24T16:39:05+00:00,Not exposed (browser),https://www.avafin.mx/
+MX-02-B7-cat,MX,AvaFin,https://www.avafin.mx/,2026-12-24T16:39:05+00:00,Not exposed (browser),https://www.avafin.mx/
+MX-02-B7-comisiones,MX,AvaFin,https://www.avafin.mx/,2026-12-24T16:39:05+00:00,Not exposed (browser),https://www.avafin.mx/
+MX-02-B7-contrato,MX,AvaFin,https://www.avafin.mx/,2026-12-24T16:39:05+00:00,Not exposed (browser),https://www.avafin.mx/
+MX-02-B7-home,MX,AvaFin,https://www.avafin.mx/,2026-12-24T16:39:04+00:00,Not exposed (browser),https://www.avafin.mx/
+MX-02-B7-leyenda-legal,MX,AvaFin,https://www.avafin.mx/,2026-12-24T16:39:05+00:00,Not exposed (browser),https://www.avafin.mx/
+MX-02-B7-s1-amortizacion,MX,AvaFin,https://www.avafin.mx/,2026-12-24T16:39:05+00:00,Not exposed (browser),https://www.avafin.mx/
+MX-07-B7-faq-cat,MX,Baubap,https://www.baubap.com/preguntas-frecuentes,2026-12-24T16:39:32+00:00,Not exposed (browser),https://www.baubap.com/preguntas-frecuentes
+MX-07-B7-faq-expanded,MX,Baubap,https://www.baubap.com/preguntas-frecuentes,2026-12-24T16:39:32+00:00,Not exposed (browser),https://www.baubap.com/preguntas-frecuentes
+MX-07-B7-home,MX,Baubap,https://www.baubap.com/preguntas-frecuentes,2026-12-24T16:39:32+00:00,Not exposed (browser),https://www.baubap.com/preguntas-frecuentes
+MX-26-B7-calcula-tu-credito,MX,Rayo Credit,https://rayocredit.com/mx/simula-tu-credito/,2026-12-24T16:40:15+00:00,Not exposed (browser),https://rayocredit.com/mx/simula-tu-credito/
+MX-26-B7-home-ejemplo,MX,Rayo Credit,https://rayocredit.com/mx/simula-tu-credito/,2026-12-24T16:40:15+00:00,Not exposed (browser),https://rayocredit.com/mx/simula-tu-credito/
+MX-26-B7-home,MX,Rayo Credit,https://rayocredit.com/mx/simula-tu-credito/,2026-12-24T16:40:15+00:00,Not exposed (browser),https://rayocredit.com/mx/simula-tu-credito/
+MX-26-B7-simulador-3000-3cuotas,MX,Rayo Credit,https://rayocredit.com/mx/simula-tu-credito/,2026-12-24T16:40:15+00:00,Not exposed (browser),https://rayocredit.com/mx/simula-tu-credito/
+MX-26-B7-simulador-default,MX,Rayo Credit,https://rayocredit.com/mx/simula-tu-credito/,2026-12-24T16:40:15+00:00,Not exposed (browser),https://rayocredit.com/mx/simula-tu-credito/
+MX-03-B7-cat,MX,Banco Azteca,https://www.bancoazteca.com.mx/productos/prestamos/prestamos-personales.html,2026-12-24T16:40:39+00:00,Not exposed (browser),https://www.bancoazteca.com.mx/productos/prestamos/prestamos-personales.html
+MX-03-B7-folletos-legales,MX,Banco Azteca,https://www.bancoazteca.com.mx/productos/prestamos/prestamos-personales.html,2026-12-24T16:40:39+00:00,Not exposed (browser),https://www.bancoazteca.com.mx/productos/prestamos/prestamos-personales.html
+MX-03-B7-top,MX,Banco Azteca,https://www.bancoazteca.com.mx/productos/prestamos/prestamos-personales.html,2026-12-24T16:40:39+00:00,Not exposed (browser),https://www.bancoazteca.com.mx/productos/prestamos/prestamos-personales.html
+MX-01-B7-cat-page,MX,Alvos,https://www.alvos.mx/prestamos-personales,2026-12-24T16:41:36+00:00,Not exposed (browser),https://www.alvos.mx/prestamos-personales
+MX-01-B7-hero-form,MX,Alvos,https://www.alvos.mx/prestamos-personales,2026-12-24T16:41:36+00:00,Not exposed (browser),https://www.alvos.mx/prestamos-personales
+MX-01-B7-legal-footer,MX,Alvos,https://www.alvos.mx/prestamos-personales,2026-12-24T16:41:36+00:00,Not exposed (browser),https://www.alvos.mx/prestamos-personales
+MX-10-B7-cat-footer-legal,MX,Credilikeme,https://www.credi.mx/cat/,2026-12-24T16:41:52+00:00,Not exposed (browser),https://www.credi.mx/cat/
+MX-10-B7-cat-table,MX,Credilikeme,https://www.credi.mx/cat/,2026-12-24T16:41:52+00:00,Not exposed (browser),https://www.credi.mx/cat/
+MX-10-B7-home-empty-date,MX,Credilikeme,https://www.credi.mx/cat/,2026-12-24T16:41:52+00:00,Not exposed (browser),https://www.credi.mx/cat/
+MX-10-B7-home-example,MX,Credilikeme,https://www.credi.mx/cat/,2026-12-24T16:41:52+00:00,Not exposed (browser),https://www.credi.mx/cat/
+MX-12-B7-calc-S1,MX,Creditea,https://www.creditea.mx/prestamos-personales,2026-12-24T16:42:55+00:00,Not exposed (browser),https://www.creditea.mx/prestamos-personales
+MX-12-B7-calc-S4,MX,Creditea,https://www.creditea.mx/prestamos-personales,2026-12-24T16:42:55+00:00,Not exposed (browser),https://www.creditea.mx/prestamos-personales
+MX-12-B7-legal-footer,MX,Creditea,https://www.creditea.mx/prestamos-personales,2026-12-24T16:42:55+00:00,Not exposed (browser),https://www.creditea.mx/prestamos-personales
+MX-17-B7-cat-costs,MX,HSBC México,https://www.hsbc.com.mx/creditos/personales/personal/,2026-12-24T16:43:11+00:00,Not exposed (browser),https://www.hsbc.com.mx/creditos/personales/personal/
+MX-17-B7-hero,MX,HSBC México,https://www.hsbc.com.mx/creditos/personales/personal/,2026-12-24T16:43:11+00:00,Not exposed (browser),https://www.hsbc.com.mx/creditos/personales/personal/
+MX-17-B7-legales,MX,HSBC México,https://www.hsbc.com.mx/creditos/personales/personal/,2026-12-24T16:43:11+00:00,Not exposed (browser),https://www.hsbc.com.mx/creditos/personales/personal/
+MX-22-B7-calc-S1,MX,Lime24 MX,https://www.lime24.mx/,2026-12-24T16:43:41+00:00,Not exposed (browser),https://www.lime24.mx/
+MX-22-B7-legal-footer,MX,Lime24 MX,https://www.lime24.mx/,2026-12-24T16:43:41+00:00,Not exposed (browser),https://www.lime24.mx/
+MX-31-B7-calc-S2,MX,Unimex,https://unimex.com.mx/finx/simulador-prestamo-personal/,2026-12-24T16:44:48+00:00,Not exposed (browser),https://unimex.com.mx/finx/simulador-prestamo-personal/
+MX-31-B7-calc-S3-clamped,MX,Unimex,https://unimex.com.mx/finx/simulador-prestamo-personal/,2026-12-24T16:44:48+00:00,Not exposed (browser),https://unimex.com.mx/finx/simulador-prestamo-personal/
+MX-31-B7-cat-page,MX,Unimex,https://unimex.com.mx/finx/simulador-prestamo-personal/,2026-12-24T16:44:49+00:00,Not exposed (browser),https://unimex.com.mx/finx/simulador-prestamo-personal/
+MX-33-B7-calculator-S1,MX,Vivus,https://www.vivus.com.mx/,2026-12-24T16:46:31+00:00,Not exposed (browser),https://www.vivus.com.mx/
+MX-33-B7-footer,MX,Vivus,https://www.vivus.com.mx/,2026-12-24T16:46:31+00:00,Not exposed (browser),https://www.vivus.com.mx/
+MX-30-B7-calculator-S4,MX,TurboPeso,https://turbopeso.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://turbopeso.mx/
+MX-30-B7-footer,MX,TurboPeso,https://turbopeso.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://turbopeso.mx/
+MX-11-B7-footer,MX,CrediPleno,https://credipleno.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://credipleno.mx/
+MX-11-B7-home,MX,CrediPleno,https://credipleno.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://credipleno.mx/
+MX-14-B7-footer,MX,CrediVenus,https://credivenus.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://credivenus.mx/
+MX-14-B7-home,MX,CrediVenus,https://credivenus.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://credivenus.mx/
+MX-19-B7-footer,MX,LanaClick,https://lanaclick.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://lanaclick.mx/
+MX-19-B7-home,MX,LanaClick,https://lanaclick.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://lanaclick.mx/
+MX-32-B7-footer,MX,VasXLana,https://vasxlana.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://vasxlana.mx/
+MX-32-B7-home,MX,VasXLana,https://vasxlana.mx/,2026-12-24T16:50:49+00:00,Not exposed (browser),https://vasxlana.mx/
+MX-04-B7-product-page,MX,BanCoppel,https://www.bancoppel.com/prestamo-personal/,2026-12-24T16:53:51+00:00,Not exposed (browser),https://www.bancoppel.com/prestamo-personal/
+MX-04-B7-calc-S3-run1,MX,BanCoppel,https://www.bancoppel.com/prestamo-personal/,2026-12-24T16:53:51+00:00,Not exposed (browser),https://www.bancoppel.com/prestamo-personal/
+MX-04-B7-calc-S4-run2,MX,BanCoppel,https://www.bancoppel.com/prestamo-personal/,2026-12-24T16:53:51+00:00,Not exposed (browser),https://www.bancoppel.com/prestamo-personal/
+MX-18-B7-une-article,MX,Kueski,https://preguntas.frecuentes.kueski.com/hc/es/articles/12325086556059-CAT,2026-12-24T16:54:36+00:00,Not exposed (browser),https://preguntas.frecuentes.kueski.com/hc/es/articles/12325086556059-CAT
+MX-18-B7-prestamos-personales,MX,Kueski,https://preguntas.frecuentes.kueski.com/hc/es/articles/12325086556059-CAT,2026-12-24T16:54:36+00:00,Not exposed (browser),https://preguntas.frecuentes.kueski.com/hc/es/articles/12325086556059-CAT
+MX-25-B7-product-page,MX,Provident México,https://www.provident.com.mx/beneficios-provident/prestamo-personal-provident,2026-12-24T16:55:13+00:00,Not exposed (browser),https://www.provident.com.mx/beneficios-provident/prestamo-personal-provident
+MX-27-B7-product-page,MX,Santander México,,2026-12-24T16:55:48+00:00,Not exposed (browser),
+MX-17-B7-une-contratos-404,MX,HSBC México,,2026-12-24T16:56:20+00:00,Not exposed (browser),
+MX-17-B7-aclaraciones-une-tab,MX,HSBC México,,2026-12-24T16:56:20+00:00,Not exposed (browser),
+MX-28-B7-une-aspx-404,MX,Scotiabank México,,2026-12-24T16:56:41+00:00,Not exposed (browser),
+MX-28-B7-contacto,MX,Scotiabank México,,2026-12-24T16:56:42+00:00,Not exposed (browser),
+MX-28-B7-aclaraciones-une,MX,Scotiabank México,,2026-12-24T16:56:42+00:00,Not exposed (browser),
+MX-27-F9-00,MX,Santander,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:ca66cd6c-1c69-4add-b652-e7d850b020c6/original/as/tarifas-y-comisiones-consumo-ajuste-comision.pdf,2026-12-24T18:21:27.645236+00:00,200,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:ca66cd6c-1c69-4add-b652-e7d850b020c6/original/as/tarifas-y-comisiones-consumo-ajuste-comision.pdf
+MX-27-F9-01,MX,Santander,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:57d37a99-3014-4ba9-9799-41efc2c3563c/original/as/contrato-unico-de-credito-al-consumo-santander.pdf,2026-12-24T18:21:27.644724+00:00,200,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:57d37a99-3014-4ba9-9799-41efc2c3563c/original/as/contrato-unico-de-credito-al-consumo-santander.pdf
+MX-27-F9-02,MX,Santander,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:95f815f3-9707-4ddf-99b1-9ac025c2699a/original/as/folleto-electronico-ajuste-comision.pdf,2026-12-24T18:21:27.643492+00:00,200,https://assets.santandermedia.com/adobe/assets/urn:aaid:aem:95f815f3-9707-4ddf-99b1-9ac025c2699a/original/as/folleto-electronico-ajuste-comision.pdf
+MX-12-F9-07,MX,Creditea,https://www.creditea.mx/,2026-12-24T18:21:27.650824+00:00,200,https://www.creditea.mx/
+MX-12-F9-08,MX,Creditea,https://www.creditea.mx/precios,2026-12-24T18:21:27.648771+00:00,200,https://www.creditea.mx/precios
+MX-23-F9-11,MX,MoneyMan,https://www.moneyman.com.mx/terminosycondiciones/,2026-12-24T18:21:32.172705+00:00,200,https://www.moneyman.com.mx/terminosycondiciones/
+MX-07-F9-16,MX,Baubap,https://registros.condusef.gob.mx/reca/tarjeta_nueva.php?pidact=144983&numreg=16161-999-040727%2F04-02846-1126,2026-12-24T18:21:32.742305+00:00,200,https://registros.condusef.gob.mx/reca/tarjeta_nueva.php?pidact=144983&numreg=16161-999-040727%2F04-02846-1126
+MX-07-F9-17,MX,Baubap,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/144983c.pdf,2026-12-24T18:21:32.813410+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/144983c.pdf
+MX-26-F9-18,MX,Rayo Credit,https://rayocredit.com/mx/,2026-12-24T18:21:32.854795+00:00,200,https://rayocredit.com/mx/
+MX-26-F9-19,MX,Rayo Credit,https://rayocredit.com/mx/wp-content/uploads/sites/5/2024/11/Terminos_Condiciones_Prestamo_Rayo_MX_24062024.pdf,2026-12-24T18:21:33.446543+00:00,200,https://rayocredit.com/mx/wp-content/uploads/sites/5/2024/11/Terminos_Condiciones_Prestamo_Rayo_MX_24062024.pdf
+MX-23-F9-20,MX,MoneyMan,https://www.moneyman.com.mx/0-interes-en-tu-primer-prestamo/,2026-12-24T18:21:33.517579+00:00,200,https://www.moneyman.com.mx/0-interes-en-tu-primer-prestamo/
+MX-12-F9-21,MX,Creditea,https://www.creditea.mx/prestamos-personales,2026-12-24T18:21:34.522291+00:00,200,https://www.creditea.mx/prestamos-personales
+MX-03-F9-23,MX,Banco Azteca,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/contrato-credimax.pdf,2026-12-24T18:22:17.929963+00:00,200,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/contrato-credimax.pdf
+MX-03-F9-24,MX,Banco Azteca,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/f-inf-credimax-credito-efectivo.pdf,2026-12-24T18:22:17.931152+00:00,200,https://www.bancoazteca.com.mx/content/dam/azteca/docs/producto/prestamos/prestamos-personales/261125/f-inf-credimax-credito-efectivo.pdf
+MX-07-F9-25,MX,Baubap,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/512367a.pdf,2026-12-24T18:22:17.927904+00:00,200,https://registros.condusef.gob.mx/reca/admin/contratos_anexos/512367a.pdf
+MX-11-F10-045,MX,CrediPleno,https://credipleno.mx/,2026-12-24T18:33:05.621620+00:00,200,https://credipleno.mx/
+MX-14-F10-050,MX,CrediVenus,https://credivenus.mx/,2026-12-24T18:33:07.733665+00:00,200,https://credivenus.mx/
+MX-19-F10-055,MX,LanaClick,https://lanaclick.mx/,2026-12-24T18:33:07.931411+00:00,200,https://lanaclick.mx/
+MX-30-F10-060,MX,TurboPeso,https://turbopeso.mx/,2026-12-24T18:33:11.706119+00:00,200,https://turbopeso.mx/
+MX-32-F10-066,MX,VasXLana,https://vasxlana.mx/,2026-12-24T18:33:12.087483+00:00,200,https://vasxlana.mx/
+MX-25-F10-070,MX,Provident,https://www.provident.com.mx/beneficios-provident/prestamo-personal-provident,2026-12-24T18:33:12.131181+00:00,200,https://www.provident.com.mx/beneficios-provident/prestamo-personal-provident
+MX-25-F10-071,MX,Provident,https://www.provident.com.mx/beneficios-provident/calculadora-prestamo,2026-12-24T18:33:12.133307+00:00,200,https://www.provident.com.mx/beneficios-provident/calculadora-prestamo
+MX-25-F10-072,MX,Provident,https://www.provident.com.mx/bienvenido-provisocio,2026-12-24T18:33:15.597465+00:00,200,https://www.provident.com.mx/bienvenido-provisocio
+MX-PUB-01,MX,Official authority,https://www.banxico.org.mx/CAT/Explicaciones.html,2026-12-24T19:00:28.976734+00:00,200,https://www.banxico.org.mx/CAT/Explicaciones.html
+MX-PUB-02,MX,Official authority,https://comparador.banxico.org.mx/ComparadorCrediticio/informacion-general-de-creditos.jsp?question=6,2026-12-24T19:00:28.978234+00:00,200,https://comparador.banxico.org.mx/ComparadorCrediticio/informacion-general-de-creditos.jsp?question=6
