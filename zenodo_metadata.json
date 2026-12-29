@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "title": "Investigaciones de Valtuma 2026: transparencia y CAT, SOFOM E.N.R. y señales de alerta en préstamos en México",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-27",
+    "description": "<p>Datos abiertos, metodología, diccionarios de datos, gráficos originales e informe de tres investigaciones publicadas por el equipo editorial de Valtuma en valtuma.mx. Corte de investigación: 24 de diciembre de 2026. Publicación: 27 de diciembre de 2026. Versión pública de los datos 1.0.</p><p><strong>MX-1. Transparencia y CAT de préstamos personales en México: auditoría 2026.</strong> En 29 marcas candidatas, 4 (13.79%) cumplieron íntegramente el criterio de monto total a pagar o calendario de pagos y 25 (86.21%) el de aviso de privacidad, una diferencia de 72.41 puntos porcentuales. 9 de 29 (31.03%) cumplieron el criterio completo del CAT, su base respecto al IVA y la fecha. <a href=\"https://valtuma.mx/investigaciones/transparencia-cat-prestamos-2026/\">https://valtuma.mx/investigaciones/transparencia-cat-prestamos-2026/</a></p><p><strong>MX-2. SOFOM E.N.R. y préstamos digitales: registro y divulgación en México.</strong> En 22 marcas candidatas no identificadas como bancos se establecieron cinco coincidencias registrales (22.73%). 19 de 22 cumplieron el criterio completo de identidad y contacto, 3 de 22 el de contrato público y 2 de 22 el del CAT, su base respecto al IVA y la fecha. <a href=\"https://valtuma.mx/investigaciones/sofom-enr-fintech-prestamos-registro-costo-2026/\">https://valtuma.mx/investigaciones/sofom-enr-fintech-prestamos-registro-costo-2026/</a></p><p><strong>MX-3. Señales de alerta en préstamos digitales: auditoría de información pública.</strong> De 29 marcas candidatas, 26 cumplieron el criterio completo de identidad y contacto, 25 el de aviso de privacidad, 18 el de canal de quejas y 9 el de contrato público. <a href=\"https://valtuma.mx/investigaciones/senales-alerta-prestamos-en-linea-2026/\">https://valtuma.mx/investigaciones/senales-alerta-prestamos-en-linea-2026/</a></p><p>Las muestras parten del catálogo mexicano de Valtuma y no son muestras probabilísticas de las instituciones financieras mexicanas. Los resultados describen únicamente la muestra y no determinan legalidad, fraude ni un ranking. Cada observación aplicable se codifica como D (completa), P (parcial), U (sin resolver), M (ausencia documentada) o X (no aplica); proporción completa = D / (D + P + U + M) x 100.</p><p>Declaración editorial: Valtuma es una plataforma comercial de comparación de préstamos. Las investigaciones fueron preparadas por su equipo editorial y no constituyen asesoría financiera o jurídica individual.</p>",
+    "creators": [
+      {
+        "name": "Equipo editorial de Valtuma",
+        "affiliation": "Valtuma (valtuma.mx)"
+      }
+    ],
+    "keywords": [
+      "México",
+      "préstamos personales",
+      "préstamos en línea",
+      "CAT",
+      "Costo Anual Total",
+      "transparencia",
+      "SOFOM E.N.R.",
+      "SIPRES",
+      "CONDUSEF",
+      "fintech",
+      "montadeudas",
+      "datos abiertos"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "spa",
+    "version": "1.0",
+    "related_identifiers": [
+      {
+        "identifier": "https://valtuma.mx/investigaciones/transparencia-cat-prestamos-2026/",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://valtuma.mx/investigaciones/sofom-enr-fintech-prestamos-registro-costo-2026/",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://valtuma.mx/investigaciones/senales-alerta-prestamos-en-linea-2026/",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://creativecommons.org/licenses/by/4.0/",
+        "relation": "isLicensedBy",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Páginas canónicas: https://valtuma.mx/investigaciones/transparencia-cat-prestamos-2026/ ; https://valtuma.mx/investigaciones/sofom-enr-fintech-prestamos-registro-costo-2026/ ; https://valtuma.mx/investigaciones/senales-alerta-prestamos-en-linea-2026/ . Contacto: info@valtuma.mx"
+  }
+}
