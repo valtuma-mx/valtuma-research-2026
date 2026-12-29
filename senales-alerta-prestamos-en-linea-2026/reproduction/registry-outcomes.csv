@@ -1,0 +1,5 @@
+cohort,status,n,denominator,pct,member_ids,note
+MX_all,no_matching_record_in_queries,11,29,37.93,MX-01;MX-11;MX-13;MX-14;MX-15;MX-19;MX-24;MX-25;MX-26;MX-30;MX-32,"Search outcome, not registration/legal compliance or contracting identity determination"
+MX_all,registry_record_found_operator_pending,2,29,6.9,MX-12;MX-23,"Search outcome, not registration/legal compliance or contracting identity determination"
+MX_all,registry_record_matched_brand_or_legal_name,12,29,41.38,MX-03;MX-04;MX-06;MX-07;MX-08;MX-10;MX-17;MX-18;MX-22;MX-27;MX-28;MX-33,"Search outcome, not registration/legal compliance or contracting identity determination"
+MX_all,unrelated_or_historical_name_match,4,29,13.79,MX-02;MX-20;MX-29;MX-31,"Search outcome, not registration/legal compliance or contracting identity determination"

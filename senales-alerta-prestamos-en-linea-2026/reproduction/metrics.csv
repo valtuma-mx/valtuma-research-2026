@@ -1,0 +1,11 @@
+study_id,cohort,metric,level,n_applicable,n_rows,D,P,U,M,X,D_pct,DP_pct,U_pct,M_pct,denominator_rule,evidence_join,note
+MX-3,catalogue_brand_audit,entity_and_contact,subcriterion,29,29,26,3,0,0,0,89.66,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+MX-3,catalogue_brand_audit,registration_disclosed,subcriterion,29,29,11,8,10,0,0,37.93,65.52,34.48,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+MX-3,catalogue_brand_audit,public_contract,subcriterion,29,29,9,18,2,0,0,31.03,93.1,6.9,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+MX-3,catalogue_brand_audit,privacy_notice,subcriterion,29,29,25,4,0,0,0,86.21,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+MX-3,catalogue_brand_audit,interest_rate_basis,subcriterion,29,29,14,5,10,0,0,48.28,65.52,34.48,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+MX-3,catalogue_brand_audit,cat_number_basis_date,subcriterion,29,29,9,11,9,0,0,31.03,68.97,31.03,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+MX-3,catalogue_brand_audit,opening_fee,subcriterion,29,29,14,4,11,0,0,48.28,62.07,37.93,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+MX-3,catalogue_brand_audit,ongoing_other_fees,subcriterion,29,29,12,10,7,0,0,41.38,75.86,24.14,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+MX-3,catalogue_brand_audit,conditional_approval,subcriterion,29,29,25,4,0,0,0,86.21,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+MX-3,catalogue_brand_audit,complaints_channel,subcriterion,29,29,18,11,0,0,0,62.07,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
